@@ -1,4 +1,4 @@
-![Logo](http://craft-server.cz/wiki/residence_logo.png)
+{{http://ltcraft.lt/wp-content/uploads/2015/08/Logo.png|Logo}}
 
 **Welcome to the Residence wiki!**
 
