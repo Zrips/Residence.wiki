@@ -1,0 +1,80 @@
+**Command List**
+
+* Full Command List and explanation on command usage.
+* To run a command as admin, use **/resadmin** instead of **/res**.
+
+**General Commands**
+
+* **/res ? [pagenumber]** - displays help. Typing a number at the end moves to a different page. Defaults to page 1.
+* **/resadmin** - use this instead of /res whenever you want to run something as admin.
+
+**Selection Commands**
+* **/res select [x y z]** - select a cuboid area to protect, using either the selection tool (wooden axe by default) or specifying X, Y, and Z as a distance on those axes from the center point where you are standing ("10 5 10" would select an area 21 wide x 11 high x 21 long.
+* **/res select chunk** - Select a whole chunk for protection.
+* **/res select expand [amount]** - Expand selection in direction your looking.
+* **/res select size** - show selected area size
+* **/res select shift [amount]** - Shift selection in direction your looking.
+* **/res select vert** - expand selection from sky to bedrock
+* **/res select worldedit** - use an area defined by WorldEdit
+
+**Creation Commands**
+* **/res area [add/remove/replace] <residence> [areaID]** - Add or remove areas to the residence. These can overlap with areas of the same residence.
+* **/res create [ResidenceName]** - create a residence
+* **/res remove [ResidenceName]** - remove a residence
+* **/res removeall** - remove all your residences
+* **/res subzone <ResidenceName> [SubZoneName]** - create a subzone in your residence. You must be the owner to do this.
+
+**Info Commands**
+* **/res area list [residence]** - list areas within a residence
+* **/res area listall [residence]** - list areas and their coordinates for a residence
+* **/res current** - show residence you're currently in (since 2.3.3)
+* **/res info <ResidenceName>** - get info on a residence, leave off <ResidenceName> to view info on the one your standing in.
+* **/res list** - list residences you own
+* **/res listall** - list all residences
+* **/res limits** - list all important limitations
+* **/res sublist** - list all subzones in current residence (since 2.3.3)
+* **/res version** - list plugin version information
+
+**Flag Commands**
+* **/res gset <ResidenceName> [GroupName] [flag] [true/false/remove]** - set flags on different groups
+* **/res lset <ResidenceName> [blacklist/ignorelist] [material]** - add/remove a material from the residence's blacklist / ignorelist.
+* **/res lset <ResidenceName> info** - list the Residence's blacklist/ignorelist settings.
+* **/res pset <ResidenceName> [PlayerName] [flag] [true/false/remove]** - set flags on different players
+* **/res set <ResidenceName> [flag] [true/false/remove]** - set flags on residences.
+
+**Utility Commands**
+* **/res expand [amount]** - Expands residence you are standing in direction you are facing by specified amount.
+* **/res contract [amount]** - Contracts residence you are standing in direction you are facing by specified amount.
+* **/res default [residence]** - Restores residence to default flags.
+* **/res give [residence] [player]** - Gives residence to another player. Player must be online and you have to own the residence.
+* **/res lists** - Predefined residence permission lists, do '/res lists' for details.
+* **/res message [residence] [enter/leave] [message]** - sets a enter or leave area message. You can ommit <residence> to use the one your standing in.
+* **/res message [residence] remove [enter/leave]** - removes a enter or leave message.
+* **/res mirror [source] [target]** - mirrors permissions from one residence to another. You must be owner of both to do this.
+* **/res rename [OldName] [NewName]** - Rename a residence. For subzones, OldName must the the full name(parent.subzone), while NewName is only the new name.
+* **/res renamearea [residence] [OldName] [NewName]** - Rename a physical area attached to a residence.
+* **/res tp [residence]** - teleport to a location
+* **/res tpset** - set the teleport location in your residence.
+* **/res unstuck** - moves you outside the protected area your in
+
+**Market / Economy Commands**
+* **/res lease [renew/cost] [residence]** - renew / show cost of renewing a residence. Cost only applies if using iConomy.
+* **/res market list** - view the list of residences for sale
+* **/res market info [residence]** - view info on a residence for sale.
+* **/res market sell [residence] [amount]** - put up a residence for sale.
+* **/res market unsell [residence]** - stop selling a residence.
+* **/res market buy [residence]** - buy a residence.
+* **/res market rentable [residence] [cost] [days] <repeat:t/f>** - Make a residence rentable for [days] number of days at a time, at [cost] for that time period. If <repeat:t>, the residence will be rentable again automatically at the expire of the current renter.
+* **/res market rent [residence] <repeat:t/f>** - rent a residence, if repeat is true the residence will be re-rented upon expire automatically as long as the owner has <repeat:t> for the rentable.
+* **/res market release [residence]** - remove a residence from rent or rentable status.
+
+**Admin Commands**
+* **/resadmin lease set [residence] [#days/infinite]** - sets a lease on a residence to expire in # days or to never expire.
+* **/resadmin removeall [player]** - remove all residences owned by a player
+* **/resadmin setowner [residence] [player]** - changed a residences owner.
+* **/resadmin server [residence]** - set a Residence to server owned.
+* **/resload** - Loads the residence plugin. *NOTE* Any changes in res.yml will not be overwritten. Use this setting if you recently added/changed res.yml and want to push the changes to the server.
+* **/rereload** - Reloads the residence plugin. *NOTE* Will overwrite any changes in the res.yml to the settings originally loaded with the plugin/server. Do not use if you added/changed anything in res.yml. Use /resload instead.
+* **/resworld remove [world]** - Removes every residence in a world. *NOTE* Be careful with this! This will remove all residences saved in the specified world. This cannot be undone.
+
+**There may be more commands then on this list, as it is not always up to date.**
