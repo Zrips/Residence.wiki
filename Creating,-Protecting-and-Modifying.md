@@ -76,6 +76,8 @@ Does not prevent TNT placing or breaking.
 This includes doors, chests, furnaces, dispensers, levers etc. Overrides 'container' if applicable.
 * **\<vehicledestroy\>** - Allows or denys vehicle destroy.
 * **\<waterflow\>** - allows or denys water flow, overrides flow.
+* **\<command\>** - allows or denys command use in residence.
+* **\<nomobs\>** - prevents monsters from entering residence.
 
 **Setting up a residence with flags:**
 * Once you have your residence created, you can apply a number of different flags(see above) to help further protect it.
