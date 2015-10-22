@@ -74,7 +74,7 @@
 * **/resadmin setowner [residence] [player]** - changed a residences owner.
 * **/resadmin server [residence]** - set a Residence to server owned.
 * **/resload** - Loads the residence plugin. *NOTE* Any changes in res.yml will not be overwritten. Use this setting if you recently added/changed res.yml and want to push the changes to the server.
-* **/rereload** - Reloads the residence plugin. *NOTE* Will overwrite any changes in the res.yml to the settings originally loaded with the plugin/server. Do not use if you added/changed anything in res.yml. Use /resload instead.
+* **/resreload** - Reloads the residence plugin. *NOTE* Will overwrite any changes in the res.yml to the settings originally loaded with the plugin/server. Do not use if you added/changed anything in res.yml. Use /resload instead.
 * **/resworld remove [world]** - Removes every residence in a world. *NOTE* Be careful with this! This will remove all residences saved in the specified world. This cannot be undone.
 
 **There may be more commands then on this list, as it is not always up to date.**
