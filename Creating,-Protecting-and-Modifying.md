@@ -3,7 +3,7 @@ Creating a residence is easy, and many options can be applied to it to allow fur
 If you still have trouble understand, please check the Residence spigot forum thread.
 
 **To create a residence:**
-* Create a residence is easy. All you need to do is equip the selection tool* (**wooden pickaxe** by default) and select the two corners of the area you want to protect.
+* Create a residence is easy. All you need to do is equip the selection tool* (**wooden hoe** by default) and select the two corners of the area you want to protect.
 * You can also do this with **/res select [x] [y] [z]** 
 * If you want to expand the selection from sky to bedrock, type **/res select vert**
 * You can expand the selection by looking in the direction you want to expand and typing **/res select expand <amount>**
