@@ -1,4 +1,4 @@
-![Logo](http://ltcraft.lt/wp-content/uploads/2015/08/Logo.png)
+![Logo](http://ltcraft.lt/wp-content/uploads/2016/06/newlogo2.jpg)
 
 **Welcome to the Residence wiki!**
 
