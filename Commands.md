@@ -1,10 +1,8 @@
-**Command List**
-
-* Full Command List and explanation on command usage.
-* To run a command as admin, use **/resadmin** instead of **/res**.
+# **Command List**
+Full Command List and explanation on command usage.
+To run a command as an admin, use **/resadmin** instead of **/res**
 
 **General Commands**
-
 * **/res ? [pagenumber]** - displays help. Typing a number at the end moves to a different page. Defaults to page 1.
 * **/resadmin** - use this instead of /res whenever you want to run something as admin.
 
