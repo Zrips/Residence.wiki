@@ -2,18 +2,18 @@
 Full Command List and explanation on command usage described below. [ ] brackets indicate an additional argument to provide. Do not include the brackets themselves.  To run a command as admin, use **/resadmin** instead of **/res**
 
 ## **General Commands**  
-• /res ? [pagenumber] - displays help. Typing a number at the end moves to a different page. Defaults to page 1.  
-• /resadmin - use this instead of /res whenever you want to run something as admin.  
+**/res ?** [_pagenumber_] - displays help. Typing a number at the end moves to a different page. Defaults to page 1.  
+**/resadmin** - use this instead of /res whenever you want to run something as admin.  
 
 ## **Selection Commands**  
-• /res select [x y z] - select a cuboid area to protect, using either the selection tool (wooden axe by default) or specifying X, Y, and Z as a distance on those axes from the center point where you are standing.  
+**/res select** [_x y z_] - select a cuboid area to protect, using either the selection tool (wooden axe by default) or specifying X, Y, and Z as a distance on those axes from the center point where you are standing.  
   Example: /res select 10 5 10 would select an area of 21 wide x 11 high x 21 long which is double the selection size plus the one block you are standing on.  
-• /res select chunk - Select a whole chunk for protection.  
-• /res select expand [amount] - Expand selection in direction your looking.  
-• /res select size - show selected area size.   
-• /res select shift [amount] - Shift selection in direction your looking.  
-• /res select vert - expand selection from sky to bedrock.  
-• /res select worldedit - use an area defined by WorldEdit.  
+**/res select chunk** - Select a whole chunk for protection.  
+**/res select expand** [_amount_] - Expand selection in direction your looking.  
+**/res select size** - show selected area size.   
+**/res select shift** [_amount_] - Shift selection in direction your looking.  
+**/res select vert** - expand selection from sky to bedrock.  
+**/res select worldedit** - use an area defined by WorldEdit.  
 
 ## **Creation Commands**  
 • /res area [add/remove/replace] [areaID] - Add or remove areas to the residence. These can overlap with areas of the same residence.  
@@ -34,11 +34,12 @@ Full Command List and explanation on command usage described below. [ ] brackets
 • /res version - list plugin version information.  
 
 ## **Flag Commands**  
+Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  
 • /res gset [GroupName] [flag] [true/false/remove] - set flags on different groups.  
 • /res lset [blacklist/ignorelist] [material] - add/remove a material from the residence's blacklist / ignorelist.  
 • /res lset info - list the Residence's blacklist/ignorelist settings.  
 • /res pset [PlayerName] [flag] [true/false/remove] - set flags on different players.  
-• /res set [flag] [true/false/remove] - set flags on residences.  
+• /res set [residence] [flagName] [true/false/remove] - set flags on residences.  When standing in a residence, the residence name is not required.  When the GUI option is enabled in the config.yml, using /res set with no arguments opens a GUI showing all the flags which can be set using the left/right mouse click.
 
 ## **Utility Commands**  
 • /res expand [amount] - Expands existing residence you are standing in the direction you are facing by specified amount.  
