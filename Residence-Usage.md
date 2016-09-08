@@ -16,6 +16,7 @@ Full Command List and explanation on command usage described below. [ ] brackets
 
 ## **Creation Commands**  
 **/res area** [_add_/_remove_/_replace_] [_areaID_] - Add or remove areas to the residence. These can overlap with areas of the same residence.  
+**/res auto** [_ResidenceName_] [_radius_] - Creates a residence using the maximum allowable settings from the groups.yml file for MaxEastWest, MaxNorthSouth, MaxUpDown and MaxHeight values as the size of the residence.
 **/res create** [_ResidenceName_] - create a residence. Use after you have selected the starting [x y z] and ending [x y z] points with the selection tool or /res select [x y z] command.  
 **/res remove** [_ResidenceName_] - remove a residence by name.  
 **/res removeall** - remove all your residences.  
@@ -33,20 +34,30 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res version** - list plugin version information.  
 
 ## **Flag Commands**  
-Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  
+Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  This section is not the same as /res lists commands.  Actions taken using commands below are executed immediately.
 **/res gset** [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different groups.  
 **/res lset **[_blacklist_/_ignorelist_] [_material_] - add/remove a material (block) from the residence's blacklist / ignorelist.  
 **/res lset info** - list the Residence's blacklist/ignorelist settings.  
 **/res pset** [_PlayerName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different players.  
 **/res set **[_residence_] [_FlagName_] [_true_/_false_/_remove_] - set flags on residences.  When standing in a residence, the residence name is not required.  When the GUI option is enabled in the config.yml, using /res set with no arguments opens a GUI showing all the flags which can be set using the left/right mouse click.
 
+## **Predefined Flag List Permission Commands**  
+The commands in this section define a list to be used when residences are created.  A residence [_ListName_] with either [_PlayerName_] or [_GroupName_] are applied to a Residence when the **/res lists apply** command is executed.
+**/res lists** - the command by itself without the arguments displays a lit of options to choose from which allows changes to predefined list of Flag Permissions for a Residence, Player or Group.  
+**/res lists add** [_ListName_] - create a flag permissions list.  
+**/res lists remove** [_ListName_] - remove a flag permissions list.  
+**/res lists apply** [_ListName_] [_ResidenceName_] - apply the flag list to an existing residence. This will overwrite flag settings of the same name with those of the list specified.  
+**/res lists set** [_ListName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a flag in a flags list.   
+**/res lists pset** [_ListName_] [_PlayerName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a players flag in a flags list.  
+**/res lists gset** [_ListName_] [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a groups flag in a flags list.  (HOVER OVER EVENT is incorrectly showing help for **/res lists view**)    
+**/res lists view** [_ListName_] - view all flag permissions of a flag list.  
+
 ## **Utility Commands**  
 **/res expand** [_amount_] - Expands existing residence you are standing in the direction you are facing by specified amount.  
 **/res contract** [_amount_] - Contracts existing residence you are standing in the direction you are facing by specified amount.  
 **/res default** [_residence_] - Restores residence to default flags.  
 **/res give** [_residence_] [_player_] - Gives residence to another player. Player must be online and you have to own the residence.  
-**/res lists** - Provides a predefined list of residence permissions.  
-/res message [residence] [enter/leave] [message] - sets a enter or leave area message. You can omit the [residence] argument if you are standing in it.  
+**/res message** [_residence_] [_enter_/_leave_] [_message_] - sets a enter or leave area message. You can omit the [_residence_] argument if you are standing in it.  
 **/res message** [_residence_] **remove **[_enter_/_leave_] - removes a enter or leave message.  
 **/res mirror** [_source_] [_target_] - mirrors permissions from one residence to another. You must be owner of both to do this.
 **/res rename** [_OldName_] [_NewName_] - Rename a residence. For subzones, OldName must the full name (parent.subzone), while NewName is only the new name.  
