@@ -58,7 +58,7 @@ The commands in this section define a list to be used when residences are create
 **/res default** [_residence_] - Restores residence to default flags.  
 **/res give** [_residence_] [_player_] - Gives residence to another player. Player must be online and you have to own the residence.  
 **/res message** [_residence_] [_enter_/_leave_] [_message_] - sets a enter or leave area message. You can omit the [_residence_] argument if you are standing in it.  
-**/res message** [_residence_] **remove **[_enter_/_leave_] - removes a enter or leave message.  
+**/res message** [_residence_] **remove** [_enter_/_leave_] - removes a enter or leave message.  
 **/res mirror** [_source_] [_target_] - mirrors permissions from one residence to another. You must be owner of both to do this.
 **/res rename** [_OldName_] [_NewName_] - Rename a residence. For subzones, OldName must the full name (parent.subzone), while NewName is only the new name.  
 **/res renamearea** [_residence_] [_OldName_] [_NewName_] - Rename a physical area attached to a residence.  
