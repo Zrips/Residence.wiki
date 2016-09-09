@@ -23,7 +23,7 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res subzone** [_SubZoneName_] - create a subzone in your residence. You must be the owner to do this.  
 
 ## **Info Commands**  
-**/res area list **[_residence_] - list areas within a residence.  
+**/res area list** [_residence_] - list areas within a residence.  
 **/res area listall** [_residence_] - list areas and their coordinates for a residence.  
 **/res current** - show residence you're currently in (since 2.3.3).  
 **/res info**  - get info on a residence, leave off to view info on the one your standing in.  
@@ -36,10 +36,10 @@ Full Command List and explanation on command usage described below. [ ] brackets
 ## **Flag Commands**  
 Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  This section is not the same as /res lists commands.  Actions taken using commands below are executed immediately.
 **/res gset** [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different groups.  
-**/res lset **[_blacklist_/_ignorelist_] [_material_] - add/remove a material (block) from the residence's blacklist / ignorelist.  
+**/res lset** [_blacklist_/_ignorelist_] [_material_] - add/remove a material (block) from the residence's blacklist / ignorelist.  
 **/res lset info** - list the Residence's blacklist/ignorelist settings.  
 **/res pset** [_PlayerName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different players.  
-**/res set **[_residence_] [_FlagName_] [_true_/_false_/_remove_] - set flags on residences.  When standing in a residence, the residence name is not required.  When the GUI option is enabled in the config.yml, using /res set with no arguments opens a GUI showing all the flags which can be set using the left/right mouse click.
+**/res set** [_residence_] [_FlagName_] [_true_/_false_/_remove_] - set flags on residences.  When standing in a residence, the residence name is not required.  When the GUI option is enabled in the config.yml, using /res set with no arguments opens a GUI showing all the flags which can be set using the left/right mouse click.
 
 ## **Predefined Flag List Permission Commands**  
 The commands in this section define a list to be used when residences are created.  A residence [_ListName_] with either [_PlayerName_] or [_GroupName_] are applied to a Residence when the **/res lists apply** command is executed.
@@ -62,28 +62,28 @@ The commands in this section define a list to be used when residences are create
 **/res mirror** [_source_] [_target_] - mirrors permissions from one residence to another. You must be owner of both to do this.
 **/res rename** [_OldName_] [_NewName_] - Rename a residence. For subzones, OldName must the full name (parent.subzone), while NewName is only the new name.  
 **/res renamearea** [_residence_] [_OldName_] [_NewName_] - Rename a physical area attached to a residence.  
-**/res tp** [_residence_] - teleport to a residence location. Use /res tpset first to set the tp location for players to go to.  
+**/res tp** [_residence_] - teleport to a residence location. Use **/res tpset** first to set the tp location for players to go to.  
 **/res tpset** - set the exact teleport location in your residence including where you are facing.  
 **/res unstuck** - moves you outside the protected area your in when you are unable to move.  
 
 ## **Market / Economy Commands**  
-**/res lease **[_renew_/_cost_] [_residence_] - renew / show cost of renewing a residence. Cost only applies if using iConomy.  
+**/res lease** [_renew_/_cost_] [_residence_] - renew / show cost of renewing a residence. Cost only applies if using iConomy.  
 **/res market list** - view the list of residences for sale.  
 **/res market info** [_residence_] - view info on a residence for sale.  
 **/res market sell** [_residence_] [_amount_] - put up a residence for sale.  
-**/res market unsell **[_residence_] - stop selling a residence.  
+**/res market unsell** [_residence_] - stop selling a residence.  
 **/res market buy** [_residence_] - buy a residence previously added to the sell list.  
-**/res market rentable **[_residence_] [_cost_] [_days_] **repeat:**[_t_/_f_] - Make a residence rentable for [days] number of days at a time, at [_cost_] for that time period. If **repeat:t**, the residence will be rentable again automatically at the expire of the current renter.  
+**/res market rentable** [_residence_] [_cost_] [_days_] **repeat:** [_t_/_f_] - Make a residence rentable for [days] number of days at a time, at [_cost_] for that time period. If **repeat:t**, the residence will be rentable again automatically at the expire of the current renter.  
 **/res market rent** [_residence_] **repeat:**[_t_/_f_] - rent a residence, if repeat is true the residence will be re-rented upon expire automatically as long as the owner has **repeat:t** for the rentable.  
 **/res market release** [_residence_] - remove a residence from rent or rentable status.  
 
 ## **Admin Commands**  
 **/resadmin lease set** [_residence_] [_#days_/_infinite_] - sets a lease on a residence to expire in # days or to never expire.  
 **/resadmin removeall** [_player_] - remove all residences owned by a player.  
-**/resadmin setowner **[_residence_] [_player_] - change a residences owner to another player.  
+**/resadmin setowner** [_residence_] [_player_] - change a residences owner to another player.  
 **/resadmin server** [_residence_] - set a Residence to server owned.  
 **/resload** - Loads the residence plugin. NOTE Any changes in res.yml will not be overwritten. Use this setting if you recently added/changed res.yml and want to push the changes to the server.  
-**/resreload **- Reloads the residence plugin. NOTE Will overwrite any changes in the res.yml to the settings originally loaded with the plugin/server. Do not use if you added/changed anything in res.yml. Use **/resload **instead.  
+**/resreload** - Reloads the residence plugin. NOTE Will overwrite any changes in the res.yml to the settings originally loaded with the plugin/server. Do not use if you added/changed anything in res.yml. Use **/resload** instead.  
 **/resworld remove** [_world_] - Removes every residence in a world. NOTE: Be very careful with this as it will remove all residences saved in the specified world and CANNOT be undone.  
 
 ## **Console Commands**
