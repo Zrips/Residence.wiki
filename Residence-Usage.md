@@ -89,6 +89,14 @@ The commands in this section define a list to be used when residences are create
 ## **Console Commands**
 **res listall -a** - Provides a complete listing of all residences without pagination. Note: If your world has thousands of residences, it could cause slight lag until the list completes.  
 **res listall** - provides a complete listing of all residences with pagination.  In game, there will be six (6) residences per page and in console, there will be twenty (20) residences per page.  Each will show Page # of ### at the top of each page.  
-...  
-...  
-
+  
+  
+## **Area Commands**  
+Area commands are used to mark sections of a residence and name them.  For example, if you have a Super Store with multiple departments, you could create the residence named SuperStore and use the **/res area add SuperStore FoodDept** to show where the food department is within the residence.  
+You must first select the Primary and Secondary coordinates for the area being **added **or **replaced**.  You are charged for creating areas within a residence.  
+  
+**/res area add** [_ResidenceName_] [_AreaName_] - adds an area to the residence.  Cannot overlap more than one residence.  
+**/res area list** [_ResidenceName_] [_PageNumber_] - lists all area names for the residence.  Paging is available if more than 6 areas are defined.  
+**/res area listall** [_ResidenceName_] [_PageNumber_] - lists all Area Names, coordinates and size for the residence.  Paging is available if more than 6 areas are define.  
+**/res area remove** [_ResidenceName_] [_AreaName_] - removes/deletes an Area Name from the residence.  
+**/res area replace** [_ResidenceName_] [_AreaName_] - replaces an existing Area Name with a new Area Name for the new coordinates.  
