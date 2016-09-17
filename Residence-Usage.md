@@ -65,6 +65,17 @@ The commands in this section define a list to be used when residences are create
 **/res tp** [_residence_] - teleport to a residence location. Use **/res tpset** first to set the tp location for players to go to.  
 **/res tpset** - set the exact teleport location in your residence including where you are facing.  
 **/res unstuck** - moves you outside the protected area your in when you are unable to move.  
+  
+  
+## **Chat Commands**  
+Chat channels are private chat sessions that only those who join "that channel" can see/reply to messages in them.  All users not in the chat channel will not be part of the conversations.  
+**/res rc** [_ResidenceName_] - Joins current or defined residence chat channel **(note spelling in help is shown incorrectly as chanel) and the hover event shows description for rt, not rc**  The ResidenceName must match a Residence in the world in order to join the chat channel.  
+**/res rc leave** - Leaves the current residence chat channel.  
+**/res rc setcolor** [_ColorCode_] - Sets residence chat channel text color.  
+**/res rc setprefix** [_NewName_] - Sets residence chat channel prefix.  
+**/res rc kick** [_PlayerName_] - Kicks a player from the channel.  
+**/res rc delprefix** [_NewName_] - this isn't listed, but shouldn't there be an option to remove the prefix if one is added.  
+  
 
 ## **Market / Economy Commands**  
 **/res lease** [_renew_/_cost_] [_residence_] - renew / show cost of renewing a residence. Cost only applies if using iConomy.  
