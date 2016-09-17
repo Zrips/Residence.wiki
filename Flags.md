@@ -5,7 +5,7 @@ Setting the Flag Value to **enable**, allows using of that feature. These flags 
 Setting the Flag Value to **disable**, denies using that feature.  These flags always require a second flag setting.  
 Setting the Flag Value to **remove**, removes the flag setting from a residence (regardless of previous value).  
 
-**Flag Name**    **Description**  
+**Flag Name** - **Description**  
 
 **admin** - gives a player permission to change flags on a residence.  
 **animalkilling** - allow or deny animal killing.  
