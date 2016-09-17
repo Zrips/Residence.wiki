@@ -1,3 +1,23 @@
+## **Flag Commands**  
+Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  This section is not the same as /res lists commands.  Actions taken using commands below are executed immediately.
+**/res gset** [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different groups.  
+**/res lset** [_blacklist_/_ignorelist_] [_material_] - add/remove a material (block) from the residence's blacklist / ignorelist.  
+**/res lset info** - list the Residence's blacklist/ignorelist settings.  
+**/res pset** [_PlayerName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different players.  
+**/res set** [_residence_] [_FlagName_] [_true_/_false_/_remove_] - set flags on residences.  When standing in a residence, the residence name is not required.  When the GUI option is enabled in the config.yml, using /res set with no arguments opens a GUI showing all the flags which can be set using the left/right mouse click.
+
+## **Predefined Flag List Permission Commands**  
+The commands in this section define a list to be used when residences are created.  A residence [_ListName_] with either [_PlayerName_] or [_GroupName_] are applied to a Residence when the **/res lists apply** command is executed.
+**/res lists** - the command by itself without the arguments displays a lit of options to choose from which allows changes to predefined list of Flag Permissions for a Residence, Player or Group.  
+**/res lists add** [_ListName_] - create a flag permissions list.  
+**/res lists remove** [_ListName_] - remove a flag permissions list.  
+**/res lists apply** [_ListName_] [_ResidenceName_] - apply the flag list to an existing residence. This will overwrite flag settings of the same name with those of the list specified.  
+**/res lists set** [_ListName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a flag in a flags list.   
+**/res lists pset** [_ListName_] [_PlayerName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a players flag in a flags list.  
+**/res lists gset** [_ListName_] [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a groups flag in a flags list.  (HOVER OVER EVENT is incorrectly showing help for **/res lists view**)    
+**/res lists view** [_ListName_] - view all flag permissions of a flag list.  
+  
+  
 ## **Flag Names**  
 Setting the Flag Value to **true**, allows the action.  
 Setting the Flag Value to **false**, denies the action.  
