@@ -87,7 +87,24 @@ Chat channels are private chat sessions that only those who join "that channel" 
 **/res market rentable** [_residence_] [_cost_] [_days_] **repeat:** [_t_/_f_] - Make a residence rentable for [days] number of days at a time, at [_cost_] for that time period. If **repeat:t**, the residence will be rentable again automatically at the expire of the current renter.  
 **/res market rent** [_residence_] **repeat:**[_t_/_f_] - rent a residence, if repeat is true the residence will be re-rented upon expire automatically as long as the owner has **repeat:t** for the rentable.  
 **/res market release** [_residence_] - remove a residence from rent or rentable status.  
-
+  
+  
+## **Shop Commands**
+**/res shop** - displays the list of Shop commands used to create, like and vote on shops.  This provides a listing of "approved" shopping areas within the world making them more visible than just a sign.  
+**/res shop list** - view a list of approved shops in the world.  
+**/res shop createboard** [_Place_]w- creates a Shop Board where all shops can be listed.  
+**/res shop vote** [_ResidenceName_] [_Amount_] - allows players to vote 1-10 on the popularity or approval rating of the shop.  
+**/res shop like** [_ResidenceName_] - allows players to "like" a shop.  Similar to liking a post on a social site.  
+**/res shop votes** [_ResidenceName_] [_PageNumber_] - displays all the votes for a residence with paging available if more than one page exists.  
+**/res shop likes** [_ResidenceName_] [_PageNumber_] - displays all the likes for a residence with paging available if more than one page exists.  
+**/res shop setdesc** [_Text_] - sets a text message/description for a Shop.  Color code is supported and multi-lines (use /n for a new line).  
+  
+  
+## **Residence Bank Commands**
+**/res bank [_deposit/withdrawal_] [_ResidenceName_] [_Amount_] - deposits or withdraws money of a Residence Bank.  The residence must have the **bank** flag set to true.  
+**/res resbank [_deposit/withdrawal_] [_Amount_]  - deposits or withdraws money of a Residence Bank.  The residence must have the **bank** flag set to true and you must be standing in the residence.  
+  
+  
 ## **Admin Commands**  
 **/resadmin lease set** [_residence_] [_#days_/_infinite_] - sets a lease on a residence to expire in # days or to never expire.  
 **/resadmin removeall** [_player_] - remove all residences owned by a player.  
