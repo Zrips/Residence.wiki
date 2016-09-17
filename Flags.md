@@ -5,8 +5,17 @@ Setting the Flag Value to **enable**, allows using of that feature. These flags 
 Setting the Flag Value to **disable**, denies using that feature.  These flags always require a second flag setting.  
 Setting the Flag Value to **remove**, removes the flag setting from a residence (regardless of previous value).  
 
-**Flag Name** - **Description**  
+**Examples:**  
+To allow all players to "build" in a residence, add the build flag.  
+**/res set** _Z-Castle_ **build true**  
+To allow specific players to "build" in a residence, add the build flag.  
+**/res pset** _Z-Castle johndoe_ **build true**  
+To remove all flags from a residence for a specific player.  
+**/res pset** _Z-Castle johndoe_ **removeall**  
 
+
+**Flag Name** - **Description**  
+***
 **admin** - gives a player permission to change flags on a residence.  
 **animalkilling** - allow or deny animal killing.  
 **animals** - allow or deny animal spawns.  
@@ -76,12 +85,12 @@ Setting the Flag Value to **remove**, removes the flag setting from a residence 
 **night** - sets night time in residence.  
 **nmonsters** - allow or deny natural monster spawns.  
 **nodurability** - allow or deny item durability loss.  
-**nofly** - allow or deny fly in residence.  Fly permission must be enabled on server for this to take effect.
+**nofly** - allow or deny fly in residence.  Fly permission must be enabled on server for this to take effect.  
 **nomobs** - allow or deny monsters from entering a residence.  
 **note** - allow or deny players use of note blocks.  
 **overridepvp** - allow or deny override any plugin with pvp protection.  
 **piston** - allow or deny pistons from pushing or pulling blocks in the residence.  
-**pistonprotection** - _ENABLE_ or _DISABLE_ piston block move in or out of residence - also requires piston flag.
+**pistonprotection** - _ENABLE_ or _DISABLE_ piston block move in or out of residence - also requires piston flag.  
 **place** - allow or deny placement of blocks, overrides the build flag.  
 **pressure** - allow or deny players use of pressure plates.  
 **pvp** - allow or deny pvp in the residence.  
