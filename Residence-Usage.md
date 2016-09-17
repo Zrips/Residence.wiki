@@ -99,4 +99,5 @@ You must first select the Primary and Secondary coordinates for the area being *
 **/res area list** [_ResidenceName_] [_PageNumber_] - lists all area names for the residence.  Paging is available if more than 6 areas are defined.  
 **/res area listall** [_ResidenceName_] [_PageNumber_] - lists all Area Names, coordinates and size for the residence.  Paging is available if more than 6 areas are define.  
 **/res area remove** [_ResidenceName_] [_AreaName_] - removes/deletes an Area Name from the residence.  
+**/res renamearea** [_ResidenceName_] [_oldAreaName_] [_newAreaName_] - renames an existing area of a residence to a new name.  
 **/res area replace** [_ResidenceName_] [_AreaName_] - replaces an existing Area Name with a new Area Name for the new coordinates.  
