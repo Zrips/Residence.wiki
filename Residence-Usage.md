@@ -20,6 +20,7 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res create** [_ResidenceName_] - create a residence. Use after you have selected the starting [x y z] and ending [x y z] points with the selection tool or /res select [x y z] command.  
 **/res remove** [_ResidenceName_] - remove a residence by name.  
 **/res removeall** - remove all your residences.  
+**/res setmain** [_ResidenceName_] - sets the residence to be the prefix of your chat indicating your main residence.  Note: confirmation messages states "Chainged main residence to xxx"  Correct spelling is "Changed".  Also, no changes in chat window so the "prefixing" isn't working unless I'm missing something?  
 **/res subzone** [_SubZoneName_] - create a subzone in your residence. You must be the owner to do this.  
 
 ## **Info Commands**  
@@ -34,7 +35,8 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res version** - list plugin version information.  
 
 ## **Flag Commands**  
-Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  This section is not the same as /res lists commands.  Actions taken using commands below are executed immediately.
+Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  This section is not the same as /res lists commands.  Actions taken using commands below are executed immediately.  
+**/res check** [_ResidenceName_] [_FlagName_] [_PlayerName_] - checks the residence for a flag on the residence or a player flag in the residence. If you wanted to know if "tp" was allowed, you could use **/res check MyResidence tp** and if it were set, you would get a confirmation like "Flag _tp_ applies to player zrips for residence MyResidence, value = True  
 **/res gset** [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different groups.  
 **/res lset** [_blacklist_/_ignorelist_] [_material_] - add/remove a material (block) from the residence's blacklist / ignorelist.  
 **/res lset info** - list the Residence's blacklist/ignorelist settings.  
@@ -53,6 +55,7 @@ The commands in this section define a list to be used when residences are create
 **/res lists view** [_ListName_] - view all flag permissions of a flag list.  
 
 ## **Utility Commands**  
+**/res command** [_ResidenceName_] [_allow/block/list_] - another level of security to either allow or block the use of commands being used in a residence. Using the **/res command list** will show all commands allowed or blocked for the residence.  Seems that using **/res command list** is what needs to be typed to get the list.  That doesn't follow the parameters above or enable players to check commands on another residence without actually being there.  There is also no remove option which would be needed and validation shouldn't allow and block the same command (it currently does).
 **/res expand** [_amount_] - Expands existing residence you are standing in the direction you are facing by specified amount.  
 **/res contract** [_amount_] - Contracts existing residence you are standing in the direction you are facing by specified amount.  
 **/res default** [_residence_] - Restores residence to default flags.  
@@ -101,8 +104,8 @@ Chat channels are private chat sessions that only those who join "that channel" 
   
   
 ## **Residence Bank Commands**
-**/res bank [_deposit/withdrawal_] [_ResidenceName_] [_Amount_] - deposits or withdraws money of a Residence Bank.  The residence must have the **bank** flag set to true.  
-**/res resbank [_deposit/withdrawal_] [_Amount_]  - deposits or withdraws money of a Residence Bank.  The residence must have the **bank** flag set to true and you must be standing in the residence.  
+**/res bank** [_deposit/withdrawal_] [_ResidenceName_] [_Amount_] - deposits or withdraws money of a Residence Bank.  The residence must have the **bank** flag set to true.  
+**/res resbank** [_deposit/withdrawal_] [_Amount_]  - deposits or withdraws money of a Residence Bank.  The residence must have the **bank** flag set to true and you must be standing in the residence.  
   
   
 ## **Admin Commands**  
