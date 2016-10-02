@@ -32,15 +32,22 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res listall** - list all residences.  
 **/res limits** - list all important limitations.  
 **/res sublist** - list all subzones in current residence (since 2.3.3).  
+**/res tool** - this provides the player with what the selection tool is to use for the plugin when marking the primary and secondary positions.  Two lines will be returned:  
+- Selection Tool: WOOD_HOE (or some other tool)  
+- Info Tool: STRING  This doesn't add any value to a player, if anything perhaps change it to Block ID: #0290. The # associated with the tool itself.  
 **/res version** - list plugin version information.  
 
 ## **Flag Commands**  
 Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  This section is not the same as /res lists commands.  Actions taken using commands below are executed immediately.  
 **/res check** [_ResidenceName_] [_FlagName_] [_PlayerName_] - checks the residence for a flag on the residence or a player flag in the residence. If you wanted to know if "tp" was allowed, you could use **/res check MyResidence tp** and if it were set, you would get a confirmation like "Flag _tp_ applies to player zrips for residence MyResidence, value = True  
+**/res clearflags [_ResidenceName_] - removes all currently set flags in a residence.  
+**/res flags** - this provides the player with a list of flags which can be set on a residence or player.  
 **/res gset** [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different groups.  
 **/res lset** [_blacklist_/_ignorelist_] [_material_] - add/remove a material (block) from the residence's blacklist / ignorelist.  
 **/res lset info** - list the Residence's blacklist/ignorelist settings.  
+**/res pdel** [_ResidenceName_] [_PlayerName_] - removes/deletes a player and its flags from the residence.  It does not kick a player if they are still in the residence when the command is used.  
 **/res pset** [_PlayerName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different players.  
+**/res reset** [_ResidenceName_] - resets all the flags on a residence to their defaults.  Very useful when trying to get something to work and want to start from scratch.  
 **/res set** [_residence_] [_FlagName_] [_true_/_false_/_remove_] - set flags on residences.  When standing in a residence, the residence name is not required.  When the GUI option is enabled in the config.yml, using /res set with no arguments opens a GUI showing all the flags which can be set using the left/right mouse click.
 
 ## **Predefined Flag List Permission Commands**  
@@ -55,17 +62,25 @@ The commands in this section define a list to be used when residences are create
 **/res lists view** [_ListName_] - view all flag permissions of a flag list.  
 
 ## **Utility Commands**  
-**/res command** [_ResidenceName_] [_allow/block/list_] - another level of security to either allow or block the use of commands being used in a residence. Using the **/res command list** will show all commands allowed or blocked for the residence.  Seems that using **/res command list** is what needs to be typed to get the list.  That doesn't follow the parameters above or enable players to check commands on another residence without actually being there.  There is also no remove option which would be needed and validation shouldn't allow and block the same command (it currently does).
+**/res command** [_ResidenceName_] [_allow/block/list_] - another level of security to either allow or block the use of commands being used in a residence. Using the **/res command list** will show all commands allowed or blocked for the residence.  Seems that using **/res command list** is what needs to be typed to get the list.  That doesn't follow the parameters above or enable players to check commands on another residence without actually being there.  There is also no remove option which would be needed and validation shouldn't allow and block the same command (it currently does).  Having an option to see what commands are being validate against would be a bonus.  
+**/res compass** [_ResidenceName_] - sets the compass to point to the residence.  If you are holding the compass, it will direct you back to your residence?  Or is this doing something completely different?  
+**/res current** - tells you which residence you are standing in.  Similar to the **/res info**, but this only displays "You are standing in Residence MyResidenceName".  
+**/res confirm** - this is used where some actions require a confirmation/approval to continue.  Very similar to if you delete a file in a computer, it will prompt you to confirm you want to delete it as the action cannot be reversed.  
 **/res expand** [_amount_] - Expands existing residence you are standing in the direction you are facing by specified amount.  
 **/res contract** [_amount_] - Contracts existing residence you are standing in the direction you are facing by specified amount.  
 **/res default** [_residence_] - Restores residence to default flags.  
+**/res gui** - this is similar to pressing escape on some keyboards to close the chat window showing the commands you may have entered previously.  Not all operating systems recognize pressing an Esc button on a keyboard.  This command helps in this scenario.  
 **/res give** [_residence_] [_player_] - Gives residence to another player. Player must be online and you have to own the residence.  
+**/res material** [_Material_] - this doesn't appear to do anything but return "Invalid Material...".  If there is a specific type of material this works for, we need to provide a list to show it, or explain better what this is used for and why.  
 **/res message** [_residence_] [_enter_/_leave_] [_message_] - sets a enter or leave area message. You can omit the [_residence_] argument if you are standing in it.  
 **/res message** [_residence_] **remove** [_enter_/_leave_] - removes a enter or leave message.  
 **/res mirror** [_source_] [_target_] - mirrors permissions from one residence to another. You must be owner of both to do this.
 **/res rename** [_OldName_] [_NewName_] - Rename a residence. For subzones, OldName must the full name (parent.subzone), while NewName is only the new name.  
 **/res renamearea** [_residence_] [_OldName_] [_NewName_] - Rename a physical area attached to a residence.  
+**/res show [_ResidenceName_] - will show a visual effect outlining the residence provided.  If standing in the residence, the _ResidenceName_ is not required.  
+**/res signconvert** - this will attempt to convert the saved sign data from 3rd party plugins.  I'm not sure what the usage is here or an example of when/why someone needs to use this command.  
 **/res tp** [_residence_] - teleport to a residence location. Use **/res tpset** first to set the tp location for players to go to.  
+**/res tpconfirm** - teleports the player to a residence when teleportation is not safe to do so.  
 **/res tpset** - set the exact teleport location in your residence including where you are facing.  
 **/res unstuck** - moves you outside the protected area your in when you are unable to move.  
   
@@ -113,6 +128,7 @@ Chat channels are private chat sessions that only those who join "that channel" 
 **/resadmin removeall** [_player_] - remove all residences owned by a player.  
 **/resadmin setowner** [_residence_] [_player_] - change a residences owner to another player.  
 **/resadmin server** [_residence_] - set a Residence to server owned.  
+**/resadmin signupdate** - this command updates signs (sign update), not (signup date).  However, when I tried this even selecting some signs, all I get returned is "0 signs updated!".  So we'll need an example scenario of when/how to use this.  
 **/resload** - Loads the residence plugin. NOTE Any changes in res.yml will not be overwritten. Use this setting if you recently added/changed res.yml and want to push the changes to the server.  
 **/resreload** - Reloads the residence plugin. NOTE Will overwrite any changes in the res.yml to the settings originally loaded with the plugin/server. Do not use if you added/changed anything in res.yml. Use **/resload** instead.  
 **/resworld remove** [_world_] - Removes every residence in a world. NOTE: Be very careful with this as it will remove all residences saved in the specified world and CANNOT be undone.  
@@ -120,6 +136,7 @@ Chat channels are private chat sessions that only those who join "that channel" 
 ## **Console Commands**
 **res listall -a** - Provides a complete listing of all residences without pagination. Note: If your world has thousands of residences, it could cause slight lag until the list completes.  
 **res listall** - provides a complete listing of all residences with pagination.  In game, there will be six (6) residences per page and in console, there will be twenty (20) residences per page.  Each will show Page # of ### at the top of each page.  
+**res removeworld [_WorldName_] - removes the world from the server??  Why would the plugin provide an option to remove a world which would only end up causing the server to fail?  I did not test this command for obvious reasons. :-)  
   
   
 ## **Area Commands**  
