@@ -50,9 +50,9 @@ To remove all flags from a residence for a specific player.
 **beacon** - allow or deny interaction with beacon.  
 **bed** - allow or deny players use of a bed (sleep).  
 **brew** - allow or deny players using a brewing stand.  
-**bucket** - allow or deny bucket filling or emptying.  
-**bucketempty** - allow or deny empty buckets.  
-**bucketfill** - allow or deny filling a bucket with any liquid.  
+**bucket** - allow or deny bucket filling or emptying.  **REMOVED - DEPRECATED**  
+**bucketempty** - allow or deny empty buckets.  **REMOVED - DEPRECATED**  
+**bucketfill** - allow or deny filling a bucket with any liquid.  **REMOVED - DEPRECATED**  
 **build** - allow or deny building anything in a residence.  
 **burn** - allow or deny Mob combustion in a residence.  
 **button** - allow or deny players using a button.  
@@ -80,16 +80,17 @@ To remove all flags from a residence for a specific player.
 **enchant** - allow or deny players using enchantment tables.  
 **enderpearl** - allow or deny teleporting to a residence with enderpearl in hand.  
 **explode** - allow or deny explosions in a residence.  
+**falldamage** - allow or deny fall damage in a residence.  When negated/denied, player will not suffer fall damage.  
 **feed** - allow or deny feeding occupants.  
-**fireball** - Allow or deny fire balls.  
+**fireball** - Allow or deny fire balls.  Default is allow when set to true or removed.  
 **firespread** - allow or deny fire spread.  
-**flow** - allow or deny liquid flow.  
+**flow** - allow or deny liquid flow.  Default is allow when sent to true or removed.  
 **flowerpot** - Allow or deny interaction with flower pot.  
 **glow** - allow or deny players glowing when entering a residence.  
 **grow** - allow or deny plant growing.  
 **healing** - allow or deny healing its occupants.  
 **hidden** - allow or deny residence from list or listall commands.  
-**hook** - allow or deny fishing rod hooking of entities.  
+**hook** - allow or deny fishing rod hooking of entities.  Default is allow when set to true or removed.  
 **hotfloor** - allow or deny damage from walking on magma blocks.  
 **iceform** - allow or deny ice forming.  
 **icemelt** - allow or deny ice melting.  
@@ -115,14 +116,14 @@ To remove all flags from a residence for a specific player.
 **note** - allow or deny players use of note blocks.  
 **overridepvp** - allow or deny override any plugin with pvp protection.  
 **piston** - allow or deny pistons from pushing or pulling blocks in the residence.  
-**pistonprotection** - _ENABLE_ or _DISABLE_ piston block move in or out of residence - also requires piston flag.  
+**pistonprotection** - _ENABLE_ or _DISABLE_ piston block move in or out of residence - also requires piston flag.  Default is set to disabled when set to false or removed.  
 **place** - allow or deny placement of blocks, overrides the build flag.  
 **pressure** - allow or deny players use of pressure plates.  
-**pvp** - allow or deny pvp in the residence.  
+**pvp** - allow or deny pvp in the residence.  Default is allow when set to true or removed.  
 **rain** - Sets weather to rainy in residence.  
 **redstone** - Gives lever, diode, button, pressure, note flags.  
 **respawn** - allow or deny automatically respawning a player.  
-**riding** - allow or deny riding a horse.  
+**riding** - allow or deny riding a horse.  Default is allow when set to true or removed.  
 **sanimals** - allow or deny spawner or spawn egg animal spawns.  
 **shear** - allow or deny sheep shearing.  
 **shop** - adds residence to special residence shop list.  
