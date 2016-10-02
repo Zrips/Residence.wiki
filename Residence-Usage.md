@@ -37,30 +37,6 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **- Info Tool:** STRING  This doesn't add any value to a player, if anything perhaps change it to Block ID: #0290. The # associated with the tool itself.  
 **/res version** - list plugin version information.  
 
-## **Flag Commands**  
-Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences.  The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag.  This section is not the same as /res lists commands.  Actions taken using commands below are executed immediately.  
-**/res check** [_ResidenceName_] [_FlagName_] [_PlayerName_] - checks the residence for a flag on the residence or a player flag in the residence. If you wanted to know if "tp" was allowed, you could use **/res check MyResidence tp** and if it were set, you would get a confirmation like "Flag _tp_ applies to player zrips for residence MyResidence, value = True  
-**/res clearflags [_ResidenceName_] - removes all currently set flags in a residence.  
-**/res flags** - this provides the player with a list of flags which can be set on a residence or player.  
-**/res gset** [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different groups.  
-**/res lset** [_blacklist_/_ignorelist_] [_material_] - add/remove a material (block) from the residence's blacklist / ignorelist.  
-**/res lset info** - list the Residence's blacklist/ignorelist settings.  
-**/res pdel** [_ResidenceName_] [_PlayerName_] - removes/deletes a player and its flags from the residence.  It does not kick a player if they are still in the residence when the command is used.  
-**/res pset** [_PlayerName_] [_FlagName_] [_true_/_false_/_remove_] - set flags on different players.  
-**/res reset** [_ResidenceName_] - resets all the flags on a residence to their defaults.  Very useful when trying to get something to work and want to start from scratch.  
-**/res set** [_residence_] [_FlagName_] [_true_/_false_/_remove_] - set flags on residences.  When standing in a residence, the residence name is not required.  When the GUI option is enabled in the config.yml, using /res set with no arguments opens a GUI showing all the flags which can be set using the left/right mouse click.
-
-## **Predefined Flag List Permission Commands**  
-The commands in this section define a list to be used when residences are created.  A residence [_ListName_] with either [_PlayerName_] or [_GroupName_] are applied to a Residence when the **/res lists apply** command is executed.
-**/res lists** - the command by itself without the arguments displays a lit of options to choose from which allows changes to predefined list of Flag Permissions for a Residence, Player or Group.  
-**/res lists add** [_ListName_] - create a flag permissions list.  
-**/res lists remove** [_ListName_] - remove a flag permissions list.  
-**/res lists apply** [_ListName_] [_ResidenceName_] - apply the flag list to an existing residence. This will overwrite flag settings of the same name with those of the list specified.  
-**/res lists set** [_ListName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a flag in a flags list.   
-**/res lists pset** [_ListName_] [_PlayerName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a players flag in a flags list.  
-**/res lists gset** [_ListName_] [_GroupName_] [_FlagName_] [_true_/_false_/_remove_] - enable / disable or remove a groups flag in a flags list.  (HOVER OVER EVENT is incorrectly showing help for **/res lists view**)    
-**/res lists view** [_ListName_] - view all flag permissions of a flag list.  
-
 ## **Utility Commands**  
 **/res command** [_ResidenceName_] [_allow/block/list_] - another level of security to either allow or block the use of commands being used in a residence. Using the **/res command list** will show all commands allowed or blocked for the residence.  Seems that using **/res command list** is what needs to be typed to get the list.  That doesn't follow the parameters above or enable players to check commands on another residence without actually being there.  There is also no remove option which would be needed and validation shouldn't allow and block the same command (it currently does).  Having an option to see what commands are being validate against would be a bonus.  
 **/res compass** [_ResidenceName_] - sets the compass to point to the residence.  If you are holding the compass, it will direct you back to your residence?  Or is this doing something completely different?  
