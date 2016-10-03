@@ -20,12 +20,12 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res select residence** - selects residence you currently are in. 
 
 ## **Creation Commands**  
-**/res area** [_add_/_remove_/_replace_] [_areaID_] - Add or remove areas to the residence. These can overlap with areas of the same residence.  
-**/res auto** [_ResidenceName_] [_radius_] - Creates a residence using the maximum allowable settings from the groups.yml file for MaxEastWest, MaxNorthSouth, MaxUpDown and MaxHeight values as the size of the residence.
 **/res create** [_ResidenceName_] - create a residence. Use after you have selected the starting [x y z] and ending [x y z] points with the selection tool or /res select [x y z] command.  
+**/res area** [_add_/_remove_/_replace_] [_areaID_] - Add or remove areas to the residence. These can overlap with areas of the same residence.  
+**/res auto** [_ResidenceName_] [_radius_] - Creates a residence using the maximum allowable settings from the groups.yml file for MaxEastWest, MaxNorthSouth, MaxUpDown and MaxHeight values as the size of the residence.  
 **/res remove** [_ResidenceName_] - remove a residence by name.  
 **/res removeall** - remove all your residences.  
-**/res setmain** [_ResidenceName_] - sets the residence to be the prefix of your chat indicating your main residence.  Note: confirmation messages states "Chainged main residence to xxx"  Correct spelling is "Changed".  Also, no changes in chat window so the "prefixing" isn't working unless I'm missing something?  
+**/res setmain** [_ResidenceName_] - sets the residence to be the prefix of your chat indicating your main residence. NOTE. This feature should be enabled in config file under **Optimizations -> GlobalChat -> Enabled** section.  
 **/res subzone** [_SubZoneName_] - create a subzone in your residence. You must be the owner to do this.  
 
 ## **Info Commands**  
@@ -44,7 +44,7 @@ Full Command List and explanation on command usage described below. [ ] brackets
 
 ## **Utility Commands**  
 **/res command** [_ResidenceName_] [_allow/block/list_] - another level of security to either allow or block the use of commands being used in a residence. Using the **/res command list** will show all commands allowed or blocked for the residence.  Seems that using **/res command list** is what needs to be typed to get the list.  That doesn't follow the parameters above or enable players to check commands on another residence without actually being there.  There is also no remove option which would be needed and validation shouldn't allow and block the same command (it currently does).  Having an option to see what commands are being validate against would be a bonus.  
-**/res compass** [_ResidenceName_] - sets the compass to point to the residence.  If you are holding the compass, it will direct you back to your residence?  Or is this doing something completely different?  
+**/res compass** [_ResidenceName_] - sets the compass to point to the residence.  If you are holding the compass, it will direct you back to your residence?  Or is this doing something completely different?    
 **/res current** - tells you which residence you are standing in.  Similar to the **/res info**, but this only displays "You are standing in Residence MyResidenceName".  
 **/res confirm** - this is used where some actions require a confirmation/approval to continue.  Very similar to if you delete a file in a computer, it will prompt you to confirm you want to delete it as the action cannot be reversed.  
 **/res expand** [_amount_] - Expands existing residence you are standing in the direction you are facing by specified amount.  
@@ -55,26 +55,24 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res material** [_Material_] - this doesn't appear to do anything but return "Invalid Material...".  If there is a specific type of material this works for, we need to provide a list to show it, or explain better what this is used for and why.  
 **/res message** [_residence_] [_enter_/_leave_] [_message_] - sets a enter or leave area message. You can omit the [_residence_] argument if you are standing in it.  
 **/res message** [_residence_] **remove** [_enter_/_leave_] - removes a enter or leave message.  
-**/res mirror** [_source_] [_target_] - mirrors permissions from one residence to another. You must be owner of both to do this.
+**/res mirror** [_source_] [_target_] - mirrors permissions from one residence to another. You must be owner of both to do this.  
 **/res rename** [_OldName_] [_NewName_] - Rename a residence. For subzones, OldName must the full name (parent.subzone), while NewName is only the new name.  
 **/res renamearea** [_residence_] [_OldName_] [_NewName_] - Rename a physical area attached to a residence.  
 **/res show [_ResidenceName_] - will show a visual effect outlining the residence provided.  If standing in the residence, the _ResidenceName_ is not required.  
 **/res signconvert** - this will attempt to convert the saved sign data from 3rd party plugins.  I'm not sure what the usage is here or an example of when/why someone needs to use this command.  
 **/res tp** [_residence_] - teleport to a residence location. Use **/res tpset** first to set the tp location for players to go to.  
-**/res tpconfirm** - teleports the player to a residence when teleportation is not safe to do so.  
+**/res tpconfirm** - teleports the player to a residence when teleportation is not safe to do so.   
 **/res tpset** - set the exact teleport location in your residence including where you are facing.  
 **/res unstuck** - moves you outside the protected area your in when you are unable to move.  
   
   
 ## **Chat Commands**  
 Chat channels are private chat sessions that only those who join "that channel" can see/reply to messages in them.  All users not in the chat channel will not be part of the conversations.  
-**/res rc** [_ResidenceName_] - Joins current or defined residence chat channel **(note spelling in help is shown incorrectly as chanel) and the hover event shows description for rt, not rc**  The ResidenceName must match a Residence in the world in order to join the chat channel.  
+**/res rc** [_ResidenceName_] - Joins current or defined residence chat channel.  
 **/res rc leave** - Leaves the current residence chat channel.  
 **/res rc setcolor** [_ColorCode_] - Sets residence chat channel text color.  
 **/res rc setprefix** [_NewName_] - Sets residence chat channel prefix.  
-**/res rc kick** [_PlayerName_] - Kicks a player from the channel.  
-**/res rc delprefix** [_NewName_] - this isn't listed, but shouldn't there be an option to remove the prefix if one is added.  
-  
+**/res rc kick** [_PlayerName_] - Kicks a player from the channel.    
 
 ## **Market / Economy Commands**  
 **/res lease** [_renew_/_cost_] [_residence_] - renew / show cost of renewing a residence. Cost only applies if using iConomy.  
@@ -109,7 +107,7 @@ Chat channels are private chat sessions that only those who join "that channel" 
 **/resadmin removeall** [_player_] - remove all residences owned by a player.  
 **/resadmin setowner** [_residence_] [_player_] - change a residences owner to another player.  
 **/resadmin server** [_residence_] - set a Residence to server owned.  
-**/resadmin signupdate** - this command updates signs (sign update), not (signup date).  However, when I tried this even selecting some signs, all I get returned is "0 signs updated!".  So we'll need an example scenario of when/how to use this.  
+**/resadmin signupdate** - this command updates signs (sign update), not (signup date). This effects only market signs.  
 **/resload** - Loads the residence plugin. NOTE Any changes in res.yml will not be overwritten. Use this setting if you recently added/changed res.yml and want to push the changes to the server.  
 **/resreload** - Reloads the residence plugin. NOTE Will overwrite any changes in the res.yml to the settings originally loaded with the plugin/server. Do not use if you added/changed anything in res.yml. Use **/resload** instead.  
 **/resworld remove** [_world_] - Removes every residence in a world. NOTE: Be very careful with this as it will remove all residences saved in the specified world and CANNOT be undone.  
@@ -117,7 +115,7 @@ Chat channels are private chat sessions that only those who join "that channel" 
 ## **Console Commands**
 **res listall -a** - Provides a complete listing of all residences without pagination. Note: If your world has thousands of residences, it could cause slight lag until the list completes.  
 **res listall** - provides a complete listing of all residences with pagination.  In game, there will be six (6) residences per page and in console, there will be twenty (20) residences per page.  Each will show Page # of ### at the top of each page.  
-**res removeworld [_WorldName_] - removes the world from the server??  Why would the plugin provide an option to remove a world which would only end up causing the server to fail?  I did not test this command for obvious reasons. :-)  
+**res removeworld [_WorldName_] - removes all residences from defined world.  
   
   
 ## **Area Commands**  
