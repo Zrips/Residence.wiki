@@ -7,12 +7,17 @@ Full Command List and explanation on command usage described below. [ ] brackets
 
 ## **Selection Commands**  
 **/res select** [_x y z_] - select a cuboid area to protect, using either the selection tool (wooden axe by default) or specifying X, Y, and Z as a distance on those axes from the center point where you are standing. Example: **/res select 10 5 10** would select an area of 21 wide x 11 high x 21 long which is double the selection size plus the one block you are standing on.  
-**/res select chunk** - Select a whole chunk for protection.  
+**/res select chunk** - Select a whole chunk for protection. 
+**/res select auto** - Starts automatic selection process.   
 **/res select expand** [_amount_] - Expand selection in direction your looking.  
-**/res select size** - show selected area size.   
+**/res select size** - show selected area size and cost.
 **/res select shift** [_amount_] - Shift selection in direction your looking.  
 **/res select vert** - expand selection from sky to bedrock.  
+**/res select sky** - expand selection to sky.  
+**/res select bedrock** - expand selection to bedrock.  
 **/res select worldedit** - use an area defined by WorldEdit.  
+**/res select coords** - shows selected coordinates.   
+**/res select residence** - selects residence you currently are in. 
 
 ## **Creation Commands**  
 **/res area** [_add_/_remove_/_replace_] [_areaID_] - Add or remove areas to the residence. These can overlap with areas of the same residence.  
