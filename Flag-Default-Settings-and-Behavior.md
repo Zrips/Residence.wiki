@@ -142,7 +142,7 @@
 <td align="left"><b>container</b></td>
 <td align="center">TRUE</td>
 <td align="center">true or removed</td>
-<td align="left">allows use of furnaces, chests, dispensers, hoppers, etc</td>
+<td align="left">allows use of furnaces, chests, dispensers, hoppers and ItemFrame fill/empty actions</td>
 </tr>
 <tr>
 <td align="left"><b>coords</b></td>
@@ -184,7 +184,7 @@
 <td align="left"><b>destroy</b></td>
 <td align="center">TRUE</td>
 <td align="center">true or removed</td>
-<td align="left">allows destruction/breaking of blocks, overrides the build flag setting</td>
+<td align="left">allows destruction/breaking of blocks and ItemFrames, overrides the build flag setting and when set to false, Withers will not destroy blocks.</td>
 </tr>
 <tr>
 <td align="left"><b>diode</b></td>
