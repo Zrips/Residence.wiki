@@ -11,6 +11,7 @@ Permissions denoted by (OP) require the player with the permission to be in the 
 **residence.flag.[_flag_]** - allows player to use particular flag even if its disabled in flag.yml file.  
 **residence.worldguard.[_worldRegionName_]** - allows creating residence intercepting with defined worldguard region.  
 **residence.max.subzones.[_number_]** - defines the maximum subzones a player can have.  
+**residence.max.subzonedepth.[_number_]** - defines the maximum depth players are allowed to be in a residence subzone. This setting could allow players at level 60 (y) and still have other levels below it, but restricting access.  
 **residence.max.rents.[_number_]** - defines the maximum number of rented places a player can have.  
 **residence.max.res.[_number_]** - defines the maximum number of residences a player can have.  
 **residence.buy** - allows a player to buy a residence (optional if group does not have CanBuy: true).  
