@@ -81,10 +81,12 @@ To remove all flags from a residence for a specific player.
 **enderpearl** - allow or deny teleporting to a residence with enderpearl in hand.  
 **explode** - allow or deny explosions in a residence.  
 **falldamage** - allow or deny fall damage in a residence.  When negated/denied, player will not suffer fall damage.  
+**fallinprotection** - allow or deny falling blocks into a residence from above it.  (e.g. sand, gravel & from sand cannons).  Default is allow when set to true or removed.  
 **feed** - allow or deny feeding occupants.  
 **fireball** - Allow or deny fire balls.  Default is allow when set to true or removed.  
-**firespread** - allow or deny fire spread.  
-**flow** - allow or deny liquid flow.  Default is allow when sent to true or removed.  
+**firespread** - allow or deny fire spread.  Default is allow when set to true or removed.  
+**flow** - allow or deny liquid flow.  Default is allow when set to true or removed.  
+**flowinprotection** - allow or deny water flow into residence from outside.  Default is allow when set to true or removed.  
 **flowerpot** - Allow or deny interaction with flower pot.  
 **glow** - allow or deny players glowing when entering a residence.  
 **grow** - allow or deny plant growing.  
@@ -142,5 +144,7 @@ To remove all flags from a residence for a specific player.
 **use** - allow or deny use of doors, lever, buttons, etc...  
 **vehicledestroy** - allow or deny vehicle destroy.  
 **waterflow** - allow or deny water flow, overrides flow.  
+**witherdamage** - allow damage from a wither inside a residence.  Default is deny when set to false or removed.  
+**witherdestruction** - allow damage to blocks from a wither inside a residence.  Default is deny when set to false or removed.  Requires **explode** flag set to true when **withdestruction** is set to true.  
 **wspeed1** - Change players walk speed in residence to 0.25.  
 **wspeed2** - Change players walk speed in residence to 1.0.  
