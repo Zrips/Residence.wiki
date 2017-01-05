@@ -36,7 +36,7 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res list** - list residences you own.  
 **/res listall** - list all residences.  
 **/res limits** - list all important limitations.  
-**/res sublist** - list all subzones in current residence (since 2.3.3).  
+**/res sublist** [_residence_] - list all subzones and their owners in current residence.  
 **/res tool** - this provides the player with what the selection tool is to use for the plugin when marking the primary and secondary positions.  Two lines will be returned:  
 **- Selection Tool:** WOOD_HOE (or some other tool)  
 **- Info Tool:** STRING  This doesn't add any value to a player, if anything perhaps change it to Block ID: #0290. The # associated with the tool itself.  
