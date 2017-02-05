@@ -25,12 +25,12 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 **Info Commands**
 * **/res area list [residence]** - list areas within a residence
 * **/res area listall [residence]** - list areas and their coordinates for a residence
-* **/res current** - show residence you're currently in (since 2.3.3)
+* **/res current** - show residence you're currently in
 * **/res info <ResidenceName>** - get info on a residence, leave off <ResidenceName> to view info on the one your standing in.
 * **/res list** - list residences you own
 * **/res listall** - list all residences
 * **/res limits** - list all important limitations
-* **/res sublist** - list all subzones in current residence (since 2.3.3)
+* **/res sublist [residence] [page]** - list all subzones in current residence. Residence Name and page required to get to additional pages.  
 * **/res version** - list plugin version information
 
 **Flag Commands**
