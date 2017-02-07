@@ -47,8 +47,8 @@ Full Command List and explanation on command usage described below. [ ] brackets
 **/res compass** [_ResidenceName_] - sets the compass to point to the residence.  If you are holding the compass, it will direct you back to your residence?  Or is this doing something completely different?    
 **/res current** - tells you which residence you are standing in.  Similar to the **/res info**, but this only displays "You are standing in Residence MyResidenceName".  
 **/res confirm** - this is used where some actions require a confirmation/approval to continue.  Very similar to if you delete a file in a computer, it will prompt you to confirm you want to delete it as the action cannot be reversed.  
-**/res expand** [_amount_] - Expands existing residence you are standing in the direction you are facing by specified amount.  
-**/res contract** [_amount_] - Contracts existing residence you are standing in the direction you are facing by specified amount.  
+**/res expand** [_amount_] - Expands existing residence you are standing in the direction you are facing by specified amount.  The same works for **/res select expand** [_amount_]  For multiple pages, click on Prev Page or Next Page.  
+**/res contract** [_amount_] - Contracts existing residence you are standing in the direction you are facing by specified amount.  The same works for **/res select contract** [_amount_]  For multiple pages, click on Prev Page or Next Page. To teleport to a subzone, hover over name and click.  
 **/res default** [_residence_] - Restores residence to default flags.  
 **/res gui** - this is similar to pressing escape on some keyboards to close the chat window showing the commands you may have entered previously.  Not all operating systems recognize pressing an Esc button on a keyboard.  This command helps in this scenario.  
 **/res give** [_residence_] [_player_] - Gives residence to another player. Player must be online and you have to own the residence.  
