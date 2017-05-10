@@ -14,6 +14,10 @@ Permissions denoted by (OP) require the player with the permission to be in the 
 **residence.max.subzonedepth.[_number_]** - defines the maximum depth players are allowed to be in a residence subzone. This setting could allow players at level 60 (y) and still have other levels below it, but restricting access.  
 **residence.max.rents.[_number_]** - defines the maximum number of rented places a player can have.  
 **residence.max.res.[_number_]** - defines the maximum number of residences a player can have.  
+**residence.max.res.unlimited** - (OP) allows to have unlimited residences
+**residence.max.rents.unlimited** - (OP) allows to have unlimited rents
+**residence.max.subzones.unlimited** - (OP) allows to have unlimited subzones
+**residence.max.subzonedepth.unlimited** - (OP) allows to have unlimited subzonedepth
 **residence.buy** - allows a player to buy a residence (optional if group does not have CanBuy: true).  
 **residence.sell** - allows a player to sell a residence (optional if group does not have CanSell: true).  
 **residence.admin** - (OP) grants access to /resadmin commands.  The resadmin commands should be reserved for administrators.  
@@ -23,6 +27,7 @@ Permissions denoted by (OP) require the player with the permission to be in the 
 **residence.create** - (Default) grants access to create residences.  
 **residence.select** - (Default) grants access to select an area to make residences.  
 **residence.nofly.bypass** - (OP) Bypasses nofly in residence.  
+**residence.itempickup.bypass** - (OP) Bypasses itempickup protection in residence. 
 **residence.delete** - (Default) allows deleting a residence you own.  
 **residence.delete.subzone** - (Default) allows deleting a subzone you own.  
 **residence.rename** - (Default) Allows renaming residences.  
