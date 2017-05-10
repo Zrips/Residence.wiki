@@ -13,6 +13,12 @@
 <td align="left">grants a player <b>/resadmin</b> permission to change flags on any residence</td>
 </tr>
 <tr>
+<td align="left"><b>anvilbreak</b></td>
+<td align="center">TRUE</td>
+<td align="center">true or removed</td>
+<td align="left">prevents anvil break after usage</td>
+</tr>
+<tr>
 <td align="left"><b>animalkilling</b></td>
 <td align="center">TRUE</td>
 <td align="center">true or removed</td>
@@ -329,6 +335,18 @@
 <td align="center">TRUE</td>
 <td align="center">true or removed</td>
 <td align="left">allows fire ignition in a residence - if firespread flag is set to false, fire can be lit, but not spread</td>
+</tr>
+<tr>
+<td align="left"><b>itemdrop</b></td>
+<td align="center">TRUE</td>
+<td align="center">true or removed</td>
+<td align="left">prevents item drop from inventory</td>
+</tr>
+<tr>
+<td align="left"><b>itempickup</b></td>
+<td align="center">TRUE</td>
+<td align="center">true or removed</td>
+<td align="left">prevents item pickup from ground</td>
 </tr>
 <tr>
 <td align="left"><b>jump2</b></td>
