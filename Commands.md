@@ -27,7 +27,7 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res area listall [residence]** - list areas and their coordinates for a residence
 * **/res current** - show residence you're currently in
 * **/res info <ResidenceName>** - get info on a residence, leave off <ResidenceName> to view info on the one your standing in.
-* **/res list** - list residences you own
+* **/res list <player>** - list residences you own or a player
 * **/res listall** - list all residences
 * **/res limits** - list all important limitations
 * **/res sublist [residence] [page]** - list all subzones in current residence. Residence Name and page required to get to additional pages.  
