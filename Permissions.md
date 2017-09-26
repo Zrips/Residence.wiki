@@ -52,3 +52,8 @@ Permissions denoted by (OP) require the player with the permission to be in the 
 **residence.backup** - allows to setting the backup flag.  
 **residence.cleanbypass** - prevents players residence being removed on automatic cleaning when player has not logged in for xx days.  
 **residence.market.evict** - allows evicting players from a residence by force.  
+**residence.tpdelaybypass** - allows to bypass tp delay to residence
+**residence.command.message.enter** - allows to modify enter message
+**residence.command.message.leave** - allows to modify leave message
+**residence.command.message.enter.remove** - allows toremove enter message
+**residence.command.message.leave.remove** - allows to remove leave meesage
