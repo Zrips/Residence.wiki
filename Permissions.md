@@ -49,6 +49,7 @@ Permissions denoted by (OP) require the player with the permission to be in the 
 **residence.bypass.build** - Bypasses build false flag.  
 **residence.bypass.destroy** - Bypasses destroy false flag.  
 **residence.bypass.ignorey** - Bypassess ignoreY setting in config.yml file and allows player to select a custom area.  
+**residence.bypass.ignoreyinsubzone** - Bypassess IgnoreYInSubzone setting in config.yml file and allows player to select a custom area inside existing residence.  
 **residence.backup** - allows to setting the backup flag.  
 **residence.cleanbypass** - prevents players residence being removed on automatic cleaning when player has not logged in for xx days.  
 **residence.market.evict** - allows evicting players from a residence by force.  
