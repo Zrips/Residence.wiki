@@ -39,6 +39,7 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res lset <ResidenceName> info** - list the Residence's blacklist/ignorelist settings.
 * **/res pset <ResidenceName> [PlayerName] [flag] [true/false/remove]** - set flags on different players
 * **/res set <ResidenceName> [flag] [true/false/remove]** - set flags on residences.
+* **/res setall [flag] [true/false/remove]** - set flags on all residences over all worlds.
 
 **Utility Commands**
 * **/res expand [amount]** - Expands residence you are standing in direction you are facing by specified amount.
