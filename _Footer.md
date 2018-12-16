@@ -1,1 +1,0 @@
-When you protect an area the default construction flag is disable how can you change the default construction flag for new residence leases? So when people protect their land THEY WILL BE ABLE TO EDIT IT?
