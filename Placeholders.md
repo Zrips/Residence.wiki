@@ -25,5 +25,5 @@
 * %residence_user_admin% - returns true or false depending if player is res admin or not
 * %residence_user_group% - returns players residence group
 
-Other Placeholders:
+## Other Placeholders:
 {residence} - has to be enabled in the config. Inserts the name of the player's main residence.
