@@ -26,4 +26,4 @@
 * %residence_user_group% - returns players residence group
 
 ## Other Placeholders:
-{residence} - has to be enabled in the config. Inserts the name of the player's main residence.
+* {residence} - has to be enabled in the config. Inserts the name of the player's main residence.
