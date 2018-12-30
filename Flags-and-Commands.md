@@ -2,7 +2,7 @@
 Flags defaults are located in the flags.yml file which enables the usage of flags and set defaults for newly created residences. The flag names cannot be changed or localized (different languages), only enable/disable the use of the flag. This section is not the same as /res lists commands. Actions taken using commands below are executed immediately.
 **/res check** [_ResidenceName_] [_FlagName_] [_PlayerName_] - checks the residence for a flag on the residence or a player flag in the residence. If you wanted to know if "tp" was allowed, you could use /res check MyResidence tp and if it were set, you would get a confirmation like "Flag tp applies to player zrips for residence MyResidence, value = True  
 **/res clearflags** [_ResidenceName_] - removes all currently set flags in a residence.  
-**/res flags** - this provides the player with a list of flags which can be set on a residence or player.  
+**/res flags** - this provides the player with a list of flags in the chat window which can be set on a residence or player. Using **/res set** with no arguments opens a GUI showing all the flags which can be set using the left/right mouse click.  
 **/res gset** [_GroupName_] [_FlagName_] [_true/false/remove_] - set flags on different groups.  
 **/res lset** [_blacklist/ignorelist_] [_Material_] - add/remove a material (block) from the residence's blacklist / ignorelist.  Player needs to know what blocks are validated for this option.  
 **/res lset info** - list the Residence's _blacklist/ignorelist_ settings.  
