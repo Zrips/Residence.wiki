@@ -47,9 +47,11 @@ Permissions denoted by (OP) require the player with the permission to be in the 
 **residence.compass** - (Default) Allows setting compass pointer to a residence.  
 **residence.randomtp** - (Default) Allows using the /res rt command to random teleport to another location in the world.  
 **residence.bypass.build** - Bypasses build false flag.  
+**residence.bypass.container** - Bypasses current container flag setting for residence.  
 **residence.bypass.destroy** - Bypasses destroy false flag.  
-**residence.bypass.ignorey** - Bypassess ignoreY setting in config.yml file and allows player to select a custom area.  
+**residence.bypass.ignorey** - Bypasses ignoreY setting in config.yml file and allows player to select a custom area.  
 **residence.bypass.ignoreyinsubzone** - Bypassess IgnoreYInSubzone setting in config.yml file and allows player to select a custom area inside existing residence.  
+**residence.bypass.use** - Bypasses current use flag setting for residence.  
 **residence.backup** - allows to setting the backup flag.  
 **residence.cleanbypass** - prevents players residence being removed on automatic cleaning when player has not logged in for xx days.  
 **residence.market.evict** - allows evicting players from a residence by force.  
