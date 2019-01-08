@@ -117,6 +117,7 @@ To remove all flags from a residence for a specific player.
 **nomobs** - allow or deny monsters from entering a residence.  
 **note** - allow or deny players use of note blocks.  
 **overridepvp** - allow or deny override any plugin with pvp protection.  
+**phantomspawn** - allow or deny phantoms spawning in residence.  
 **piston** - allow or deny pistons from pushing or pulling blocks in the residence.  
 **pistonprotection** - _ENABLE_ or _DISABLE_ piston block move in or out of residence - also requires piston flag.  Default is set to disabled when set to false or removed.  
 **place** - allow or deny placement of blocks, overrides the build flag.  
