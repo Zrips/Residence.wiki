@@ -18,8 +18,9 @@
 * %residence_user_maxsubdepth% - returns max allowed subzone depth
 * %residence_user_maxsub% - returns max subzone amount player can have
 * %residence_user_maxud% - returns max size in height
-* %residence_user_maxew% - returns max size in lenght
-* %residence_user_maxres% - returns max size in width
+* %residence_user_maxew% - returns max size in x length
+* %residence_user_maxns% - returns max size in z length
+* %residence_user_maxres% - returns max number of residences
 * %residence_user_cancreate% - returns true or false if player can create residences
 * %residence_user_amount% - returns amount of residences player currently have
 * %residence_user_admin% - returns true or false depending if player is res admin or not
