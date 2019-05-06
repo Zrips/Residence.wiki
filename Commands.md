@@ -24,6 +24,7 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 
 **Info Commands**
 * **/res area list [residence]** - list areas within a residence
+* **/res show** - shows bounds of current residence you are standing in
 * **/res area listall [residence]** - list areas and their coordinates for a residence
 * **/res current** - show residence you're currently in
 * **/res info <ResidenceName>** - get info on a residence, leave off <ResidenceName> to view info on the one your standing in.
