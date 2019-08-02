@@ -41,111 +41,116 @@ To remove all flags from a residence for a specific player.
 
 **Flag Name** - **Description**  
 ***
-**admin** - gives a player permission to change flags on a residence.  
-**animalkilling** - allow or deny animal killing.  
-**animals** - allow or deny animal spawns.  
-**anvil** - allow or deny use of an anvil.  
-**backup** - allow or deny riding a horse in a residence.  
-**bank** - allow or deny deposit/withdraw money from a residence bank.  
-**beacon** - allow or deny interaction with beacon.  
-**bed** - allow or deny players use of a bed (sleep).  
-**brew** - allow or deny players using a brewing stand.  
-**bucket** - allow or deny bucket filling or emptying.  **REMOVED - DEPRECATED**  
-**bucketempty** - allow or deny empty buckets.  **REMOVED - DEPRECATED**  
-**bucketfill** - allow or deny filling a bucket with any liquid.  **REMOVED - DEPRECATED**  
-**build** - allow or deny building anything in a residence.  
-**burn** - allow or deny Mob combustion in a residence.  
-**button** - allow or deny players using a button.  
-**cake** - allow or deny players eating cake.  
-**canimals** - allow or deny custom animal spawns.  
-**chat** - allow or deny joining chat room in a residence.  
-**chorustp** - allow or deny teleporting to a residence with chorus fruit.  
-**cmonsters** - allow or deny custom monster spawns.  
-**command** - _ENABLE_ or _DISABLE_ comamnd block use in residences.  Use with commandblock flag.  
-**commandblock** - allow or deny command block interaction.  
-**container** - allow or deny use of furnaces, chests, dispensers, etc...  
-**coords** - hides residence coordinates.  
-**craft** - grants table, enchant and brew flags.  
-**creeper** - allow or deny creeper explosions.  
-**damage** - allow or deny all entity damage in a residence.  
-**day** - sets day time in residence.  
-**decay** - allow or deny decaying in a residence.  
-**destroy** - allow or deny destruction of blocks, overrides the build flag.  
-**diode** - allow or deny players use of redstone repeaters.  
-**door** - allow or deny players opening/closing of doors and trap doors.  
-**dragongrief** - allow or deny ender dragon block griefing.  
-**dryup** - allow or deny land from drying up.  
-**dye** - allow or deny sheep dyeing.  
-**egg** - allow or deny interaction with dragon egg.  
-**enchant** - allow or deny players using enchantment tables.  
-**enderpearl** - allow or deny teleporting to a residence with enderpearl in hand.  
-**explode** - allow or deny explosions in a residence.  
-**falldamage** - allow or deny fall damage in a residence.  When negated/denied, player will not suffer fall damage.  
-**fallinprotection** - allow or deny falling blocks into a residence from above it.  (e.g. sand, gravel & from sand cannons).  Default is allow when set to true or removed.  
-**feed** - allow or deny feeding occupants.  
-**fireball** - Allow or deny fire balls.  Default is allow when set to true or removed.  
-**firespread** - allow or deny fire spread.  Default is allow when set to true or removed.  
-**flow** - allow or deny liquid flow.  Default is allow when set to true or removed.  
-**flowinprotection** - allow or deny water flow into residence from outside.  Default is allow when set to true or removed.  
-**flowerpot** - Allow or deny interaction with flower pot.  
-**glow** - allow or deny players glowing when entering a residence.  
-**grow** - allow or deny plant growing.  
-**healing** - allow or deny healing its occupants.  
-**hidden** - allow or deny residence from list or listall commands.  
-**hook** - allow or deny fishing rod hooking of entities.  Default is allow when set to true or removed.  
-**hotfloor** - allow or deny damage from walking on magma blocks.  
-**iceform** - allow or deny ice forming.  
-**icemelt** - allow or deny ice melting.  
-**ignite** - allow or deny fire ignition.  
-**jump2** - allow or deny player jumping up 2 blocks.  
-**jump3** - allow or deny player jumping up 3 blocks.  
-**keepexp** - allow or deny players keeping experience after death.  
-**keepinv** - allow or deny players keeping inventory after death.  
-**lavaflow** - allow or deny lava flow, overrides flow.  
-**leash** - allow or deny animal leashing.  
-**lever** - allow or deny players use of levers.  
-**mobexpdrop** - allow or deny mob dropping experience on death.  
-**mobitemdrop** - allow or deny mob dropping items on death.  
-**mobkilling** - allow or deny mob killing.  
-**monsters** - allow or deny monster spawns.  
-**move** - allow or deny movement in the residence.  
-**nanimals** - allow or deny natural animal spawns.  
-**night** - sets night time in residence.  
-**nmonsters** - allow or deny natural monster spawns.  
-**nodurability** - allow or deny item durability loss.  
-**nofly** - allow or deny fly in residence.  Fly permission must be enabled on server for this to take effect.  
-**nomobs** - allow or deny monsters from entering a residence.  
-**note** - allow or deny players use of note blocks.  
-**overridepvp** - allow or deny override any plugin with pvp protection.  
-**phantomspawn** - allow or deny phantoms spawning in residence.  
-**piston** - allow or deny pistons from pushing or pulling blocks in the residence.  
-**pistonprotection** - _ENABLE_ or _DISABLE_ piston block move in or out of residence - also requires piston flag.  Default is set to disabled when set to false or removed.  
-**place** - allow or deny placement of blocks, overrides the build flag.  
-**pressure** - allow or deny players use of pressure plates.  
-**pvp** - allow or deny pvp in the residence.  Default is allow when set to true or removed.  
-**rain** - Sets weather to rainy in residence.  
-**redstone** - Gives lever, diode, button, pressure, note flags.  
-**respawn** - allow or deny automatically respawning a player.  
-**riding** - allow or deny riding a horse.  Default is allow when set to true or removed.  
-**sanimals** - allow or deny spawner or spawn egg animal spawns.  
-**shear** - allow or deny sheep shearing.  
-**shop** - adds residence to special residence shop list.  
-**smonsters** - allow or deny spawner or spawn egg monster spawns.  
-**snowball** - allow or deny snowball knockback.  
-**snowtrail** - allow or deny snowman snow trails.  
-**spread** - allow or deny block spreading.  
-**subzone** - allow or deny a player to make subzones in the residence.  
-**sun** - Sets weather to sunny in residence.  
-**table** - allow or deny players to use workbenches.  
-**tnt** - allow or deny tnt explosions.  
-**tp** - allow or deny teleporting to the residence.  
-**trade** - Allow or deny villager trading in residence.  
-**trample** - Allow or deny crop trampling in residence.  
-**trusted** - gives build, use, move, container and tp flags.  
-**use** - allow or deny use of doors, lever, buttons, etc...  
-**vehicledestroy** - allow or deny vehicle destroy.  
-**waterflow** - allow or deny water flow, overrides flow.  
-**witherdamage** - allow damage from a wither inside a residence.  Default is deny when set to false or removed.  
-**witherdestruction** - allow damage to blocks from a wither inside a residence.  Default is deny when set to false or removed.  Requires **explode** flag set to true when **withdestruction** is set to true.  
-**wspeed1** - Change players walk speed in residence to 0.25.  
-**wspeed2** - Change players walk speed in residence to 1.0.  
+**anvil** - Allows or denys interaction with anvil.
+**admin** - Gives a player permission to change flags on a residence.
+**animalkilling** - Allows or denys animal killing.
+**animals** - Allows or denys animal spawns.
+**anvilbreak** - Allows or denys anvil break in residence.
+**backup** - If set to true, restores previous look of area (WordEdit required).
+**bank** - Allows or denys deposit/withdraw money from res bank.
+**bed** - Allows or denys players to use beds.
+**beacon** - Allows or denys interaction with beacon.
+**brew** - Allows or denys players to use brewing stands.
+**build** - Allows or denys building.
+**burn** - Allows or denys Mob combustion in residences.
+**button** - Allows or denys players to use buttons.
+**cake** - Allows or denys players to eat cake.
+**canimals** - Allows or denys custom animal spawns.
+**chorustp** - Allow or disallow teleporting to the residence with chorus fruit.
+**chat** - Allows to join residence chat room.
+**cmonsters** - Allows or denys custom monster spawns.
+**commandblock** - Allows or denys command block interaction.
+**command** - Allows or denys comamnd use in residences.
+**container** - Allows or denys use of furnaces, chests, dispensers, etc....
+**coords** - Hides residence coordinates.
+**craft** - Gives table, enchant, brew flags.
+**creeper** - Allow or deny creeper explosions.
+**dragongrief** - Prevents ender dragon block griefing.
+**day** - Sets day time in residence.
+**dye** - Allows or denys sheep dyeing.
+**damage** - Allows or denys all entity damage within the residence.
+**decay** - Allows or denys leave decay in the residence.
+**destroy** - Allows or denys only destruction of blocks, overrides the build flag.
+**dryup** - Prevents land from drying up.
+**diode** - Allows or denys players to use redstone repeaters.
+**door** - Allows or denys players to use doors and trapdoors.
+**egg** - Allows or denys interaction with dragon egg.
+**enchant** - Allows or denys players to use enchanting tables.
+**explode** - Allows or denys explosions in residences.
+**enderpearl** - Allow or disallow teleporting to the residence with enderpearl.
+**fallinprotection** - Protects from blocks falling into residence.
+**falldamage** - Protects players from fall damage.
+**feed** - Setting to true makes the residence feed its occupants.
+**friendlyfire** - Allow or disallow friendly fire.
+**fireball** - Allows or denys fire balls in residences.
+**firespread** - Allows or denys fire spread.
+**flowinprotection** - Allows or denys liquid flow into residence.
+**flow** - Allows or denys liquid flow.
+**flowerpot** - Allows or denys interaction with flower pot.
+**grow** - Allows or denys plant growing.
+**glow** - Players will start glowing when entering residence.
+**hotfloor** - Prevent damage from magma blocks.
+**hidden** - Hides residence from list or listall commands.
+**hook** - Allows or denys fishing rod hooking entities.
+**healing** - Setting to true makes the residence heal its occupants.
+**iceform** - Prevents from ice forming.
+**icemelt** - Prevents ice from melting.
+**ignite** - Allows or denys fire ignition.
+**itemdrop** - Allows or denys item drop.
+**itempickup** - Allows or denys item pickup.
+**jump2** - Allows to jump 2 blocks high.
+**jump3** - Allows to jump 3 blocks high.
+**keepinv** - Players keeps inventory after death.
+**keepexp** - Players keeps exp after death.
+**lavaflow** - Allows or denys lava flow, overrides flow.
+**leash** - Allows or denys aninal leash.
+**lever** - Allows or denys players to use levers.
+**mobexpdrop** - Prevents mob droping exp on death.
+**mobitemdrop** - Prevents mob droping items on death.
+**mobkilling** - Allows or denys mob killing.
+**monsters** - Allows or denys monster spawns.
+**move** - Allows or denys movement in the residence.
+**nanimals** - Allows or denys natural animal spawns.
+**nmonsters** - Allows or denys natural monster spawns.
+**night** - Sets night time in residence.
+**nofly** - Allows or denys fly in residence.
+**fly** - Toggles fly for players in residence.
+**nomobs** - Prevents monsters from entering residence.
+**note** - Allows or denys players to use note blocks.
+**nodurability** - Prevents item durability loss.
+**overridepvp** - Overrides any plugin pvp protection.
+**pressure** - Allows or denys players to use pressure plates.
+**piston** - Allow or deny pistons from pushing or pulling blocks in the residence.
+**pistonprotection** - Enables or disabled piston block move in or out of residence.
+**place** - Allows or denys only placement of blocks, overrides the build flag.
+**pvp** - Allow or deny pvp in the residence.
+**rain** - Sets weather to rainny in residence.
+**redstone** - Gives lever, diode, button, pressure, note flags.
+**respawn** - Automaticaly respawns player.
+**riding** - Prevent riding a horse.
+**shoot** - Allows or denys shooting projectile in area.
+**sun** - Sets weather to sunny in residence.
+**shop** - Adds residence to special residence shop list.
+**snowtrail** - Prevents snowman snow trails.
+**spread** - Prevents block spreading.
+**snowball** - Prevents snowball knockback.
+**sanimals** - Allows or denys spawner or spawn egg animal spawns.
+**shear** - Allows or denys sheep shear.
+**smonsters** - Allows or denys spawner or spawn egg monster spawns.
+**subzone** - Allow a player to make subzones in the residence.
+**title** - Shows or hides enter/leave message in residence.
+**table** - Allows or denys players to use workbenches.
+**tnt** - Allow or deny tnt explosions.
+**tp** - Allow or disallow teleporting to the residence.
+**trade** - Allows or denys villager trading in residence.
+**trample** - Allows or denys crop trampling in residence.
+**trusted** - Gives build, use, move, container and tp flags.
+**use** - Allows or denys use of doors, lever, buttons, etc....
+**vehicledestroy** - Allows or denys vehicle destroy.
+**witherspawn** - Allows or denys wither spawning.
+**phantomspawn** - Allows or denys phantom spawning.
+**witherdamage** - Allows or denys wither damage.
+**witherdestruction** - Allows or denys wither block damage.
+**waterflow** - Allows or denys water flow, overrides flow.
+**wspeed1** - Change players walk speed in residence to 0.25.
+**wspeed2** - Change players walk speed in residence to 1.
