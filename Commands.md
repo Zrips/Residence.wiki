@@ -46,6 +46,7 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res pset <ResidenceName> [PlayerName] [flag] [true/false/remove]** - set flags on different players
 * **/res set <ResidenceName> [flag] [true/false/remove]** - set flags on residences.
 * **/res setall [flag] [true/false/remove]** - set flags on all residences over all worlds.
+* **/res setallfor [playerName] [flag] [true/false/remove]** - Set general flags on all residences owned by particular player
 * **/res clearflags <residence>** - Remove all flags from residence
 * **/res check [residence] [flag] (playername)** - Check flag state for you
 * **/res flags** - List of all flags
@@ -65,6 +66,7 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res rename [OldName] [NewName]** - Rename a residence. For subzones, OldName must the the full name(parent.subzone), while NewName is only the new name.
 * **/res renamearea [residence] [OldName] [NewName]** - Rename a physical area attached to a residence.
 * **/res tp [residence]** - teleport to a location
+* **/res tpconfirm** - Ignore unsafe teleportation warning
 * **/res tpset** - set the teleport location in your residence.
 * **/res unstuck** - moves you outside the protected area your in
 * **/res command <residence> <allow/block/list> <command>** - Manages allowed or blocked commands in residence
@@ -73,6 +75,8 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res material [material]** - Check if material exists by its id
 * **/res reset <residence/all>** - Reset residence to default flags
 * **/res rt (worldname) (playerName)** - Teleports to random location in world
+* **/res setmain <residence>** - Sets defined residence as main to show up in chat as prefix
+* **/res tool** - Shows residence selection and info tool names
 
 **Chat Commands**
 * **/res rc (residence)** - Joins current or defined residence chat channel
@@ -80,6 +84,17 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res rc setcolor [colorCode]** - Sets residence chat channel text color
 * **/res rc setprefix [newName]** - Sets residence chat channel prefix
 * **/res rc kick [player]** - Kicks player from channel
+
+**Shop Commands**
+Residence with shop flag can utilize shop command features
+* **/res shop list** - Shows list of res shops
+* **/res shop vote <residence> [amount]** - Vote for residence shop
+* **/res shop like <residence>** - Give like for residence shop
+* **/res shop votes <residence> <page>** - Shows res shop votes
+* **/res shop likes <residence> <page>** - Shows res shop likes
+* **/res shop setdesc [text]** - Sets residence shop description
+* **/res shop createboard [place]** - Create res shop board
+* **/res shop deleteboard** - Deletes res shop board
 
 **Market / Economy Commands**
 * **/res lease [renew/cost] [residence]** - renew / show cost of renewing a residence. Cost only applies if using iConomy.
@@ -92,8 +107,11 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res market rent [residence] <repeat:t/f>** - rent a residence, if repeat is true the residence will be re-rented upon expire automatically as long as the owner has <repeat:t> for the rentable.
 * **/res market release [residence]** - remove a residence from rent or rentable status.
 * **/res bank [deposit/withdraw] <residence> [amount]** - Manage money in a Residence
+
 **Admin Commands**
 * **/res resadmin [on/off]** - Enabled or disable residence admin
+* **/res signconvert** - Converts signs from ResidenceSign plugin
+* **/res signupdate** - Updated residence signs
 * **/resadmin lease set [residence] [#days/infinite]** - sets a lease on a residence to expire in # days or to never expire.
 * **/resadmin removeall [player]** - remove all residences owned by a player
 * **/resadmin removeworld [worldName]** - Removes all residences from particular world. *NOTE* Be careful with this! This will remove all residences saved in the specified world. This cannot be undone.
