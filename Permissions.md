@@ -5,60 +5,57 @@ The use of the asterisks * wildcard character provides access to all permissions
 **-residence.admin.*** would deny access to all admin commands.  
 Permissions denoted by (OP) require the player with the permission to be in the ops.json file.  
 
-**residence.group.[_groupname_]** - defines players residence group from groups.yml file.  
-**residence.command.[_commandName_]** - allows usage of particular command. By default access to all residence commands are given to all players.  Negating a permission, placing a dash (-) before the permission) prevents players from using that command.  
-**residence.command.list.others** - allows player to see other player residence list.  
-**residence.flag.[_flag_]** - allows player to use particular flag even if its disabled in flag.yml file.  
-**residence.worldguard.[_worldRegionName_]** - allows creating residence intercepting with defined worldguard region.  
-**residence.max.subzones.[_number_]** - defines the maximum subzones a player can have.  
-**residence.max.subzonedepth.[_number_]** - defines the maximum depth players are allowed to be in a residence subzone. This setting could allow players at level 60 (y) and still have other levels below it, but restricting access.  
-**residence.max.rents.[_number_]** - defines the maximum number of rented places a player can have.  
-**residence.max.res.[_number_]** - defines the maximum number of residences a player can have.  
-**residence.max.res.unlimited** - (OP) allows to have unlimited residences
-**residence.max.rents.unlimited** - (OP) allows to have unlimited rents
-**residence.max.subzones.unlimited** - (OP) allows to have unlimited subzones
-**residence.max.subzonedepth.unlimited** - (OP) allows to have unlimited subzonedepth
-**residence.buy** - allows a player to buy a residence (optional if group does not have CanBuy: true).  
-**residence.sell** - allows a player to sell a residence (optional if group does not have CanSell: true).  
-**residence.admin** - (OP) grants access to /resadmin commands.  The resadmin commands should be reserved for administrators.  
-**residence.topadmin** - (OP) grants access to /resreload and /resload commands to reload configuration changes.  
-**residence.admin.tp** - (OP) overrides the tp flag.  
-**residence.admin.move** - (OP) override the move flag.  
-**residence.create** - (Default) grants access to create residences.  
-**residence.select** - (Default) grants access to select an area to make residences.  
-**residence.nofly.bypass** - (OP) Bypasses nofly in residence.  
-**residence.itempickup.bypass** - (OP) Bypasses itempickup protection in residence. 
-**residence.delete** - (Default) allows deleting a residence you own.  
-**residence.delete.subzone** - (Default) allows deleting a subzone you own.  
-**residence.rename** - (Default) Allows renaming residences.  
-**residence.create.subzone** - (Default) allows creating subzone in a residence/subzone you own.  
-**residence.expand** - (Default) allows expanding a residence you own.  
-**residence.expand.subzone** - (Default) allows expanding a subzone you own.  
-**residence.contract** - (Default) allows contracting/shrinking a residence you own.  
-**residence.contract.subzone** - (Default) allows contracting/shrinking a subzone you own.  
-**residence.resize** - (Default) allows resizing a residence you own.  
-**residence.versioncheck** - (OP) displays notice if a new version exists after connecting.  
-**residence.nofly.bypass** - (OP) Bypasses nofly flag in residence.  
-**residence.flag.command.bypass** - (OP) Bypasses command flag in residence.  
-**residence.select.auto.others** - (OP) Allows turning on auto selection for other players.  
-**residence.chatcolor** - (Default) Allows changing a residence chat color.  
-**residence.chatprefix** - (OP) Allows changing a residence chat prefix.  
-**residence.chatkick** - (Default) Allows kicking players from a residence chat.  
-**residence.compass** - (Default) Allows setting compass pointer to a residence.  
-**residence.randomtp** - (Default) Allows using the /res rt command to random teleport to another location in the world.  
-**residence.bypass.build** - Bypasses build false flag.  
-**residence.bypass.container** - Bypasses current container flag setting for residence.  
-**residence.bypass.destroy** - Bypasses destroy false flag.  
-**residence.bypass.ignorey** - Bypasses ignoreY setting in config.yml file and allows player to select a custom area.  
-**residence.bypass.ignoreyinsubzone** - Bypassess IgnoreYInSubzone setting in config.yml file and allows player to select a custom area inside existing residence.  
-**residence.bypass.use** - Bypasses current use flag setting for residence.  
-**residence.backup** - allows to setting the backup flag.  
-**residence.cleanbypass** - prevents players residence being removed on automatic cleaning when player has not logged in for xx days.  
-**residence.market.evict** - allows evicting players from a residence by force.  
-**residence.tpdelaybypass** - allows to bypass tp delay to residence
-**residence.randomtp.delaybypass** - allows to bypass random tp delay
-**residence.randomtp.cooldownbypass** - allows to bypass random tp cooldown
-**residence.command.message.enter** - allows to modify enter message
-**residence.command.message.leave** - allows to modify leave message
-**residence.command.message.enter.remove** - allows toremove enter message
-**residence.command.message.leave.remove** - allows to remove leave meesage
+**residence.chatcolor** - Allows to change residence chat color.<br/>
+**residence.chatprefix** - Allows to change residence chat prefix.<br/>
+**residence.chatkick** - Allows to kick player from residence chat.<br/>
+**residence.permisiononerror** - Allows to see missing permission on error message.<br/>
+**residence.command.message.enter** - Allows to change residence enter message.<br/>
+**residence.command.message.leave** - Allows to change residence leave message.<br/>
+**residence.command.message.enter.remove** - Allows to remove residence enter message.<br/>
+**residence.command.message.leave.remove** - Allows to remove residence leave message.<br/>
+**residence.cleanbypass** - Prevents residence from ebing removed on automatic cleanup.<br/>
+**residence.worldguard.[region]** - Allows to create residence inside region.<br/>
+**residence.flag.[flagname]** - Gives access to defined flag.<br/>
+**residence.tpdelaybypass** - Allows to bypass teleport delay.<br/>
+**residence.backup** - Allows to use backup flag to save residence into schematics.<br/>
+**residence.admin.tp** - Allows teleportation into residence where its not allowed.<br/>
+**residence.topadmin** - Defines as residence top admin.<br/>
+**residence.admin** - Defines as residence admin.<br/>
+**residence.admin.move** - Allows movement in residence where its not allowed.<br/>
+**residence.newguyresidence** - Creates residence on first chest place.<br/>
+**residence.bypass.ignorey** - Allows to ignore Y corrdiante restrictions.<br/>
+**residence.bypass.ignoreyinsubzone** - Allows to ignore subzone limitations.<br/>
+**residence.bypass.destroy** - Allows to bypass destroy flag.<br/>
+**residence.bypass.build** - Allows to bypass build flag.<br/>
+**residence.bypass.container** - Allows to bypass container flag.<br/>
+**residence.bypass.$1** - Allows to bypass container flag.<br/>
+**residence.buy** - Allows to buy residence.<br/>
+**residence.sell** - Allows to sell residence.<br/>
+**residence.max.res.unlimited** - Defines residence limit as unlimited.<br/>
+**residence.max.res.[number]** - Defines residence limit.<br/>
+**residence.max.subzones.unlimited** - Defines subzone limit as unlimited.<br/>
+**residence.max.subzones.[number]** - Defines subzone limit.<br/>
+**residence.max.subzonedepth.unlimited** - Defines subzone depth limit as unlimited.<br/>
+**residence.max.subzonedepth.[number]** - Defines subzone depth limit.<br/>
+**residence.max.rents.unlimited** - Defines residence rent limit as unlimited.<br/>
+**residence.max.rents.[number]** - Defines residence rent limit.<br/>
+**residence.group.[groupname]** - Defines players residence group.<br/>
+**residence.market.evict** - Allows to evict players from rented residences.<br/>
+**residence.rename** - Allows to rename residence.<br/>
+**residence.select** - Allows to select residence area.<br/>
+**residence.select.auto.others** - Allows to toggle auto selection for others.<br/>
+**residence.resize** - Allows to resize residence.<br/>
+**residence.create** - Allows to create residence.<br/>
+**residence.create.subzone** - Allows to create residence subzones.<br/>
+**residence.randomtp** - Allows to use rt command.<br/>
+**residence.randomtp.admin** - Allows to use rt command on another player.<br/>
+**residence.randomtp.cooldownbypass** - Allows to bypass random teleport command cooldown.<br/>
+**residence.randomtp.delaybypass** - Allows to bypass random teleport command delay.<br/>
+**residence.delete** - Allows to delete residence.<br/>
+**residence.delete.subzone** - Allows to delete subzone.<br/>
+**residence.command.kick.bypass** - Allows to bypass kick from residence.<br/>
+**residence.command.contract.subzone** - Allows to contract subzones.<br/>
+**residence.command.expand.subzone** - Allows to expand subzones.<br/>
+**residence.versioncheck** - Shows when we have new version of plugin.<br/>
+**residence.command.[commandName]** - Gives access to particular command.<br/>
+**residence.command.[commandname].others** - Allows to perform command on another player.<br/>
