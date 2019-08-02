@@ -28,7 +28,12 @@ Permissions denoted by (OP) require the player with the permission to be in the 
 **residence.bypass.destroy** - Allows to bypass destroy flag.<br/>
 **residence.bypass.build** - Allows to bypass build flag.<br/>
 **residence.bypass.container** - Allows to bypass container flag.<br/>
-**residence.bypass.$1** - Allows to bypass container flag.<br/>
+**residence.bypass.use** - Allows to bypass use flag.<br/>
+**residence.bypass.fly** - Allows to bypass fly flag.<br/>
+**residence.bypass.nofly** - Allows to bypass nofly flag.<br/>
+**residence.bypass.tp** - Allows to bypass command flag.<br/>
+**residence.bypass.command** - Allows to bypass command flag.<br/>
+**residence.bypass.itempickup** - Allows to bypass itempickup flag.<br/>
 **residence.buy** - Allows to buy residence.<br/>
 **residence.sell** - Allows to sell residence.<br/>
 **residence.max.res.unlimited** - Defines residence limit as unlimited.<br/>
@@ -57,5 +62,5 @@ Permissions denoted by (OP) require the player with the permission to be in the 
 **residence.command.contract.subzone** - Allows to contract subzones.<br/>
 **residence.command.expand.subzone** - Allows to expand subzones.<br/>
 **residence.versioncheck** - Shows when we have new version of plugin.<br/>
-**residence.command.[commandName]** - Gives access to particular command.<br/>
+**residence.command.[commandname]** - Gives access to particular command.<br/>
 **residence.command.[commandname].others** - Allows to perform command on another player.<br/>
