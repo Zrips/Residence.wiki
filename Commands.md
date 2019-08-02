@@ -21,6 +21,8 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res remove [ResidenceName]** - remove a residence
 * **/res removeall** - remove all your residences
 * **/res subzone <ResidenceName> [SubZoneName]** - create a subzone in your residence. You must be the owner to do this.
+* **/res auto (residence name) (radius)** - Create maximum allowed residence around you
+* **/res confirm** - Confirms removal of a residence.
 
 **Info Commands**
 * **/res area list [residence]** - list areas within a residence
@@ -30,6 +32,8 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res info <ResidenceName>** - get info on a residence, leave off <ResidenceName> to view info on the one your standing in.
 * **/res list [player]** - list residences you own or a player
 * **/res listall** - list all residences
+* **/res listallhidden** - List All Hidden Residences
+* **/res listhidden <player> <page>** - List Hidden Residences
 * **/res limits** - list all important limitations
 * **/res sublist [residence] [page]** - list all subzones in current residence. Residence Name and page required to get to additional pages.  
 * **/res version** - list plugin version information
@@ -41,6 +45,10 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res pset <ResidenceName> [PlayerName] [flag] [true/false/remove]** - set flags on different players
 * **/res set <ResidenceName> [flag] [true/false/remove]** - set flags on residences.
 * **/res setall [flag] [true/false/remove]** - set flags on all residences over all worlds.
+* **/res clearflags <residence>** - Remove all flags from residence
+* **/res check [residence] [flag] (playername)** - Check flag state for you
+* **/res flags** - List of all flags
+* **/resadmin flags** - List of all admin flags
 
 **Utility Commands**
 * **/res expand [amount]** - Expands residence you are standing in direction you are facing by specified amount.
@@ -56,6 +64,10 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res tp [residence]** - teleport to a location
 * **/res tpset** - set the teleport location in your residence.
 * **/res unstuck** - moves you outside the protected area your in
+* **/res command <residence> <allow/block/list> <command>** - Manages allowed or blocked commands in residence
+* **/res compass <residence>** - Set compass pointer to residence location
+* **/res kick <player>** - Kicks player from residence.
+* **/res material [material]** - Check if material exists by its id
 
 **Market / Economy Commands**
 * **/res lease [renew/cost] [residence]** - renew / show cost of renewing a residence. Cost only applies if using iConomy.
@@ -67,6 +79,7 @@ To run a command as an admin, use **/resadmin** instead of **/res**
 * **/res market rentable [residence] [cost] [days] <repeat:t/f>** - Make a residence rentable for [days] number of days at a time, at [cost] for that time period. If <repeat:t>, the residence will be rentable again automatically at the expire of the current renter.
 * **/res market rent [residence] <repeat:t/f>** - rent a residence, if repeat is true the residence will be re-rented upon expire automatically as long as the owner has <repeat:t> for the rentable.
 * **/res market release [residence]** - remove a residence from rent or rentable status.
+* **/res bank [deposit/withdraw] <residence> [amount]** - Manage money in a Residence
 
 **Admin Commands**
 * **/resadmin lease set [residence] [#days/infinite]** - sets a lease on a residence to expire in # days or to never expire.
